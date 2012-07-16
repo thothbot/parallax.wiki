@@ -126,7 +126,7 @@ The first parameter passed determines how wide the field of view is. The second 
 
 We will not use `onStop()` method so lets keep it blank.
 
-Then we should set up the Scene in the `onStart()` method. Lets create a red cube that is 200 units wide, tall and deep, adds the Lambert material, and adds it to the scene.
+Then we should set up the Scene in the `onStart()` method. Lets create a red wireframe cube that is 200 units wide, tall and deep, adds the Mesh basic material, and adds it to the scene.
 
 ```java
 class MyScene extends RenderingScene {
@@ -141,9 +141,10 @@ class MyScene extends RenderingScene {
 
       Cube geometry = new Cube( 200, 200, 200 );
 
-      MeshLambertMaterial.MeshLambertMaterialOptions options = new MeshLambertMaterial.MeshLambertMaterialOptions();
+      MeshBasicMaterial.MeshBasicMaterialOptions options = new MeshBasicMaterial.MeshBasicMaterialOptions();
       options.color = new Color3f(0xFF0000);
-      MeshLambertMaterial material = new MeshLambertMaterial(options);
+      options.wireframe = true;
+      MeshBasicMaterial material = new MeshBasicMaterial(options);
 
       this.mesh = new Mesh(geometry, material);
       getScene().addChild(mesh);
@@ -191,7 +192,10 @@ public void onModuleLoad() {
 }
 ```
 
-That's it! Lets start the project and see what we have.
+That's it! Lets start the project and see what we have. You should see something like this
 
+![Wireframe cube](http://thothbot.github.com/parallax/wiki/getting_started/wireframe_cube.gif)
 
-**Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**
+**Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
+
+[Download Eclipse project](http://thothbot.github.com/parallax/wiki/getting_started/Eclipse_wireframe_cube.zip)
