@@ -176,10 +176,10 @@ And the final action is to add `RenderingPanel` widget to the `Myproject.java` c
 @Override
 public void onModuleLoad() {
    RenderPanelAttributes att = new RenderPanelAttributes();
-   att.clearColor         = 0x111111; // Background color
-   att.clearAlpha         = 1.0f;     // Background color transparency
+   att.clearColor = 0x111111; // Background color
+   att.clearAlpha = 1.0f;     // Background color transparency
 		
-   final RenderingPanel renderingPanel = new RenderingPanel(att);
+   RenderingPanel renderingPanel = new RenderingPanel(att);
    renderingPanel.setRenderingScene(new MyScene());
   
    RootLayoutPanel.get().add(renderingPanel);
