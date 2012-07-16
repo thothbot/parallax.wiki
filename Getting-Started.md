@@ -185,7 +185,7 @@ public void onModuleLoad() {
 			
    @Override
    public void onAnimationReady(RenderingReadyEvent event) {
-	renderingPanel.getRenderingScene().stop();
+	renderingPanel.getRenderingScene().start();
    } });
   
    RootLayoutPanel.get().add(renderingPanel);
