@@ -192,4 +192,4 @@ That's it! Lets start the project and see what we have. You should see something
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
 
-[Download Myproject.java](http://thothbot.github.com/parallax/wiki/getting_started/Myproject.java)
+[Download source code](http://thothbot.github.com/parallax/wiki/getting_started/wireframe_cube_src.zip)
