@@ -181,12 +181,6 @@ public void onModuleLoad() {
 		
    final RenderingPanel renderingPanel = new RenderingPanel(att);
    renderingPanel.setRenderingScene(new MyScene());
-   renderingPanel.addAnimationReadyEventHandler(new RenderingReadyHandler() {
-			
-   @Override
-   public void onAnimationReady(RenderingReadyEvent event) {
-	renderingPanel.getRenderingScene().start();
-   } });
   
    RootLayoutPanel.get().add(renderingPanel);
 }
@@ -198,4 +192,4 @@ That's it! Lets start the project and see what we have. You should see something
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
 
-[Download Eclipse project](http://thothbot.github.com/parallax/wiki/getting_started/Eclipse_wireframe_cube.zip)
+[Download Myproject.java](http://thothbot.github.com/parallax/wiki/getting_started/Myproject.java)
