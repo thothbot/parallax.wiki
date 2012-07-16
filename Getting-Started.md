@@ -1,3 +1,5 @@
+Let's do few easy steps to create the first 3D Scene.
+
 ## Create new GWT web application project
 
 **Project name:** `getting_started`
