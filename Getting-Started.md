@@ -141,10 +141,9 @@ class MyScene extends RenderingScene {
 
       Cube geometry = new Cube( 200, 200, 200 );
 
-      MeshBasicMaterial.MeshBasicMaterialOptions options = new MeshBasicMaterial.MeshBasicMaterialOptions();
-      options.color = new Color3f(0xFF0000);
-      options.wireframe = true;
-      MeshBasicMaterial material = new MeshBasicMaterial(options);
+      MeshBasicMaterial material = new MeshBasicMaterial();
+      material.setColor( new Color3f(0xFF0000) );
+      material.setWireframe( true );
 
       this.mesh = new Mesh(geometry, material);
       getScene().addChild(mesh);
