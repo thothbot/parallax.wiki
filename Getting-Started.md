@@ -82,31 +82,31 @@ Then for testing run the application and open the URL `http://127.0.0.1:8888/ind
 
 You should see **Its worked** in the browser window.
 
-## Create Rendering Scene
+## Create Animated Scene
 
 Add the following code in the class `Myproject.java`:
 
 ```java
-class MyScene extends RenderingScene {
+class MyScene extends AnimatedScene {
 
    @Override
    protected void loadCamera() {
-       // Sets up default camera for the Renderer	
+       // Sets up default camera for the Animation	
    }
 
    @Override
    protected void onStop() {
-       // Called immediately after the rendering is stopped.		
+       // Called immediately after the animation is stopped.		
    }
 
    @Override
    protected void onStart() {
-       // Called before the rendering starts. The Scene should be defined here.	
+       // Called before the animation starts. The Scene should be defined here.	
    }	
 }
 ```
 
-Ok, lets create a default camera which the renderer will use in rendering.
+Ok, lets create a default camera which the renderer will use in animation.
 
 ```java
    @Override
@@ -129,13 +129,13 @@ We will not use `onStop()` method so lets keep it blank.
 Then we should set up the Scene in the `onStart()` method. Lets create a red wireframe cube that is 200 units wide, tall and deep, adds the Mesh basic material, and adds it to the scene.
 
 ```java
-class MyScene extends RenderingScene {
+class MyScene extends AnimatedScene {
 
    private Mesh mesh;	
 /* .... skipped .... */
    @Override
    protected void onStart() {
-      // Called before the rendering starts. The Scene should be defined here.
+      // Called before the animation starts. The Scene should be defined here.
       getCamera().getPosition().setZ(400);
       getScene().addChild(getCamera());
 
@@ -179,7 +179,7 @@ public void onModuleLoad() {
    att.clearAlpha = 1.0f;     // Background color transparency
 		
    RenderingPanel renderingPanel = new RenderingPanel(att);
-   renderingPanel.setRenderingScene(new MyScene());
+   renderingPanel.setAnimatedScene(new MyScene());
   
    RootLayoutPanel.get().add(renderingPanel);
 }
