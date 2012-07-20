@@ -106,12 +106,12 @@ class MyScene extends AnimatedScene {
 }
 ```
 
-Ok, lets create a default camera which the renderer will use in animation.
+Ok, lets create a default camera which the renderer will use in the animation.
 
 ```java
    @Override
    protected void loadCamera() {
-       // Loads default camera for the Renderer
+       // Loads default camera for the Animation
        setCamera(
           new PerspectiveCamera(
              70, // field of view
