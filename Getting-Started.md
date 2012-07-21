@@ -103,6 +103,11 @@ class MyScene extends AnimatedScene {
    protected void onStart() {
        // Called before the animation starts. The Scene should be defined here.	
    }	
+
+   @Override
+   protected void onUpdate(double duration) {
+      // Called when the animation should be updated.
+   }
 }
 ```
 
@@ -153,20 +158,15 @@ class MyScene extends AnimatedScene {
 
 The first line sets the camera's Z coordinates. Then we created material, mesh object and added it into scene.
 
-Ok, lets animate the cube. Add method `onUpdate(double duration)` to the `MyScene` class as the following:
+Ok, lets animate the cube. Updated method `onUpdate(double duration)` in the `MyScene` class as the following:
 
 ```java
 @Override
 protected void onUpdate(double duration) {
    this.mesh.getRotation().setX(this.mesh.getRotation().getX() + 0.005f);
    this.mesh.getRotation().setY(this.mesh.getRotation().getY() + 0.01f);
-
-   super.onUpdate(duration);
 }
 ```
-
-The method `super.onUpdate(duration)` must be called always when you override the `onUpdate(duration)` method.
-
 ##Adding RenderingPanel widget
 
 And the final action is to add `RenderingPanel` widget to the `Myproject.java` class and connect it with the `MyScene` class. Just add the following code to the `onModuleLoad()` method:
