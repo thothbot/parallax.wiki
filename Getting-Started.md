@@ -8,7 +8,7 @@ Let's do few easy steps to create the first 3D Scene.
 
 Use the latest Google Web Toolkit SDK. In this example used GWT 2.4.0.
 
-Import Parallax library to your new project.
+Download and import the latest [Parallax library](http://github.com/thothbot/parallax/downloads) into your new project.
 
 In the package `com.example.myproject` create GWT configuration file: `Myproject.gwt.xml`
 with the following content:
@@ -189,4 +189,4 @@ That's it! Lets start the project and see what we have. You should see something
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
 
-[Download the source code](http://thothbot.github.com/parallax/static/wiki/getting_started/wireframe_cube_src.zip)
+Download the [source code](http://thothbot.github.com/parallax/static/wiki/getting_started/wireframe_cube_src.zip)
