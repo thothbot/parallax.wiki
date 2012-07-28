@@ -5,3 +5,5 @@
 [Getting Started](https://github.com/thothbot/parallax/wiki/Getting-Started)
 
 **Development**
+
+[Change log](https://github.com/thothbot/parallax/wiki/Change-log)
