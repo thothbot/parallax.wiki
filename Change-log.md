@@ -3,6 +3,7 @@
 * Added Plugins support for WebGL renderer
 * Added Lens Flares Plugin
 * Added Sprite Plugin
+* Added Curves, Shapes, Extrusion
 * Added Fly controller
 * Added Post processing
 * Changed `Float` to `Double` overall
