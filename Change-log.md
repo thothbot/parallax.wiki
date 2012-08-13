@@ -11,6 +11,6 @@
 * Refactored `Shader` and `Program` classes
 * Refactored `RenderTargetTexture` and `RenderTargetTextureCube` classes
 
-#### 1.0
+#### 28 Jul 2012 - v.1.0
 
 * The first official version.
