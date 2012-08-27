@@ -1,4 +1,4 @@
-#### Development version
+#### 27 Aug 2012 - v.1.1
 
 * Added Plugins support for WebGL renderer
 * Added Lens Flares Plugin
