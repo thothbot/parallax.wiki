@@ -174,7 +174,7 @@ And the final action is to add `RenderingPanel` widget to the `Myproject.java` c
 ```java
 @Override
 public void onModuleLoad() {
-   RenderingPanel renderingPanel = new RenderingPanel(att);
+   RenderingPanel renderingPanel = new RenderingPanel();
    // Background color
    renderingPanel.setBackground(0x111111);
    renderingPanel.setAnimatedScene(new MyScene());
