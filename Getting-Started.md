@@ -123,7 +123,7 @@ Ok, lets create a default camera which the renderer will use in the animation.
              getRenderer().getCanvas().getAspectRation(), // aspect ratio 
              1, // near
              1000 // far 
-          );
+          ));
    }
 ```
 
