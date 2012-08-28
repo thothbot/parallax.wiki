@@ -123,7 +123,7 @@ Ok, lets create a default camera which the renderer will use in the animation.
              getRenderer().getCanvas().getAspectRation(), // aspect ratio 
              1, // near
              1000 // far 
-          ));
+          );
    }
 ```
 
@@ -147,7 +147,7 @@ class MyScene extends AnimatedScene {
       Cube geometry = new Cube( 200, 200, 200 );
 
       MeshBasicMaterial material = new MeshBasicMaterial();
-      material.setColor( new Color3f(0xFF0000) );
+      material.setColor( new Color(0xFF0000) );
       material.setWireframe( true );
 
       this.mesh = new Mesh(geometry, material);
