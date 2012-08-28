@@ -1,3 +1,6 @@
+#### Development version
+* Fixed Trackball control
+
 #### 27 Aug 2012 - v.1.1
 
 * Added Plugins support for WebGL renderer
