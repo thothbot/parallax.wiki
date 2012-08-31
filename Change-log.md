@@ -1,4 +1,5 @@
 #### Development version
+* Refactored `Attrubute` class
 * Fixed Trackball control
 
 #### 27 Aug 2012 - v.1.1
