@@ -1,4 +1,5 @@
 #### Development version
+* Added `Circle` geometry
 * Refactored `Attrubute` class
 * Fixed Trackball control
 
