@@ -1,4 +1,5 @@
 #### Development version
+* Added `Ray` class
 * Added `Circle` geometry
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
