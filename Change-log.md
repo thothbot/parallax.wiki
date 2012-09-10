@@ -3,6 +3,7 @@
 * Added `Circle` geometry
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
+* Renamed classes `Control`, `FirstPersonControl`, `FlyControl`, `TrackballControl` to `Controls`, `FirstPersonControls`, `FlyControls`, `TrackballControls` respectively
 * Refactored `Attrubute` class
 * Fixed Trackball control
 
@@ -15,7 +16,7 @@
 * Added Fly controller
 * Added Post processing
 * Changed `Float` to `Double` overall
-* Renamed `Color3f`, `Matrix3f`, `Matrix4f`, `Vector2f`, `Vector3f`, `Vector4f`, `UVf` to `Color`, `Matrix3`, `Matrix4`, `Vector2`, `Vector3`, `Vector4`, `UV` respectively
+* Renamed classes `Color3f`, `Matrix3f`, `Matrix4f`, `Vector2f`, `Vector3f`, `Vector4f`, `UVf` to `Color`, `Matrix3`, `Matrix4`, `Vector2`, `Vector3`, `Vector4`, `UV` respectively
 * Refactored `Shader` and `Program` classes
 * Refactored `RenderTargetTexture` and `RenderTargetTextureCube` classes
 
