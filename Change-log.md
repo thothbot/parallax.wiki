@@ -4,6 +4,7 @@
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
 * Renamed classes `Control`, `FirstPersonControl`, `FlyControl`, `TrackballControl` to `Controls`, `FirstPersonControls`, `FlyControls`, `TrackballControls` respectively
+* Renamed classes in the `geometry` package from `[ClassName]` to the `[ClassName]Geometry`
 * Refactored interface `DimensionalObject`: changed `addChild` and `removeChild` methods to `add` and `remove` respectively
 * Refactored `Attrubute` class
 * Refactored `SpotLight` class
