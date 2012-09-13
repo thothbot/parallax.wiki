@@ -5,6 +5,7 @@
 * Added `bumpMap` to `MeshPhongMaterial`
 * Renamed classes `Control`, `FirstPersonControl`, `FlyControl`, `TrackballControl` to `Controls`, `FirstPersonControls`, `FlyControls`, `TrackballControls` respectively
 * Refactored `Attrubute` class
+* Refactored `SpotLight` class
 * Fixed Trackball control
 
 #### 27 Aug 2012 - v.1.1
