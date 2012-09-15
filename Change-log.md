@@ -3,6 +3,7 @@
 * Added `Circle` geometry
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
+* Renamed in the `Loader` class `Callback` interface to the `ModelLoadHandler`
 * Renamed in the `ImageUtils` class `Callback` interface to the `ImageLoadHandler`
 * Renamed loaders: `Json`, `Collada` to `JsonLoader`, `ColladaLoader` respectively
 * Renamed shaders from `Shader[ClassName]` to the `[ClassName]Shader`
