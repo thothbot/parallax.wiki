@@ -14,7 +14,7 @@
 * Refactored interface `DimensionalObject`: changed `addChild` and `removeChild` methods to `add` and `remove` respectively
 * Refactored `Attrubute` class
 * Refactored `SpotLight` class
-* Refactored `Vector3`: changed `getRotationFromMatrix` to `setEulerFromRotationMatrix`
+* Refactored `Vector3`: changed `getRotationFromMatrix` to `setEulerFromRotationMatrix`; added `setEulerFromQuaternion`
 * Fixed Trackball control
 
 #### 27 Aug 2012 - v.1.1
