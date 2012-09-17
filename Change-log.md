@@ -1,4 +1,5 @@
 #### Development version
+* Added `ShadowMap` plugin
 * Added `Ray` class
 * Added `Circle` geometry
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
