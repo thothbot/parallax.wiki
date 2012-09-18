@@ -16,6 +16,7 @@
 * Renamed classes in the `geometries.parametric` package from `[ClassName]` to the `[ClassName]ParametricGeometry`
 * Renamed `client.shader` package to the `client.shaders`
 * Refactored interface `DimensionalObject`: changed `addChild` and `removeChild` methods to `add` and `remove` respectively
+* Refactored `CameraHelper` class
 * Refactored `Attrubute` class
 * Refactored `SpotLight` class
 * Refactored `Vector3`: changed `getRotationFromMatrix` to `setEulerFromRotationMatrix`; added `setEulerFromQuaternion`
