@@ -1,8 +1,8 @@
 #### Development version
 * Added `ShadowMap` plugin
-* Added `Ray` class
-* Added `Gyroscope` class
-* Added `Circle` geometry
+* Added classes: `Ray`, `Gyroscope`
+* Added geometry:  `CircleGeometry`
+* Added light:  `HemisphereLight` 
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
 * Added to `Vector4` methods: `lengthManhattan`, `setAxisAngleFromQuaternion`, `setAxisAngleFromRotationMatrix`
