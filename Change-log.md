@@ -5,9 +5,9 @@
 * Added light:  `HemisphereLight` 
 * Added `specularMap` to `MeshBasicMaterial`, `MeshLambertMaterial` and `MeshPhongMaterial`
 * Added `bumpMap` to `MeshPhongMaterial`
+* Added `HasNormalMap` to `MeshPhongMaterial`
 * Added to `Vector4` methods: `lengthManhattan`, `setAxisAngleFromQuaternion`, `setAxisAngleFromRotationMatrix`
 * Added to `DimensionalObject` methods: `localToWorld`, `worldToLocal`, `getDescendants`
-* Added `HasNormalMap` to `MeshPhongMaterial`
 * Renamed in the `Loader` class `Callback` interface to the `ModelLoadHandler`
 * Renamed in the `ImageUtils` class `Callback` interface to the `ImageLoadHandler`
 * Renamed loaders: `Json`, `Collada` to `JsonLoader`, `ColladaLoader` respectively
