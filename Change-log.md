@@ -1,4 +1,7 @@
 #### Development version
+
+#### 24 Sep 2012 - v.1.2
+
 * Added `ShadowMap` plugin
 * Added classes: `Ray`, `Gyroscope`
 * Added geometry:  `CircleGeometry`
