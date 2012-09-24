@@ -144,7 +144,7 @@ class MyScene extends AnimatedScene {
       getCamera().getPosition().setZ(400);
       getScene().addChild(getCamera());
 
-      Cube geometry = new Cube( 200, 200, 200 );
+      CubeGeometry geometry = new CubeGeometry( 200, 200, 200 );
 
       MeshBasicMaterial material = new MeshBasicMaterial();
       material.setColor( new Color(0xFF0000) );
