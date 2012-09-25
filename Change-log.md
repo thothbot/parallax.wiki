@@ -1,5 +1,7 @@
 #### Development version
 
+* Added `CompressedTexture`
+
 #### 24 Sep 2012 - v.1.2
 
 * Added `ShadowMap` plugin
