@@ -1,6 +1,7 @@
 #### Development version
 
 * Added `CompressedTexture`
+* Refactored GL2 Enums
 
 #### 24 Sep 2012 - v.1.2
 
