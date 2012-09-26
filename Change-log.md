@@ -2,6 +2,7 @@
 
 * Added `CompressedTexture`
 * Refactored GL2 Enums
+* Removed `ImageUtils`: all image manipulations inside `Texture` class
 
 #### 24 Sep 2012 - v.1.2
 
