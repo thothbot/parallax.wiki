@@ -6,7 +6,8 @@
 
 **Components**
 
-[Lights](http://github.com/thothbot/parallax/wiki/Lights-components)
+* [Lights](http://github.com/thothbot/parallax/wiki/Lights-components)
+* [Textures](http://github.com/thothbot/parallax/wiki/Textures-components)
 
 **Development**
 
