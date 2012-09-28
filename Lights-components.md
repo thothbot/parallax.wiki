@@ -1,0 +1,1 @@
+Light classes hierarchy diagram
