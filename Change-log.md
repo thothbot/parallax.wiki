@@ -1,6 +1,7 @@
 #### Development version
 
 * Added `CompressedTexture`
+* Renamed `AbstractShadowLight` to `ShadowLight`
 * Refactored GL2 Enums
 * Removed `ImageUtils`: all image manipulations inside `Texture` class
 
