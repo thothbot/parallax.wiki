@@ -2,11 +2,12 @@
 
 **Articles**
 
-[Getting Started](https://github.com/thothbot/parallax/wiki/Getting-Started)
+[Getting Started](http://github.com/thothbot/parallax/wiki/Getting-Started)
 
 **Components**
 
+[Lights](http://github.com/thothbot/parallax/wiki/Lights-components)
 
 **Development**
 
-[Change log](https://github.com/thothbot/parallax/wiki/Change-log)
+[Change log](http://github.com/thothbot/parallax/wiki/Change-log)
