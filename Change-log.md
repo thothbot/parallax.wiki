@@ -3,6 +3,7 @@
 * Added `CompressedTexture`
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Refactored GL2 Enums
+* Refactored `Animation.onStop()`: now it is not `abstract`
 * Removed `ImageUtils`: all image manipulations inside `Texture` class
 
 #### 24 Sep 2012 - v.1.2
