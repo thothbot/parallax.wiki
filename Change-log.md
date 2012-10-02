@@ -3,7 +3,8 @@
 * Added `CompressedTexture`
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
-* Refactored `Plugin`: all of them are part of `Scene` instead of `WebGLRenderer`
+* Renamed `core.shared.scenes` package to the `core.shared.scene`
+* Refactored `Plugin`: all of them are part of `Scene` instead of `WebGLRenderer`. All existing plugins moved to the `...plugin.scene` package instead of `...plugin`
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
 * Removed `ImageUtils`: all image manipulations inside `Texture` class
