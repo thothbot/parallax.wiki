@@ -2,6 +2,7 @@
 
 * Added `CompressedTexture`
 * Renamed `AbstractShadowLight` to `ShadowLight`
+* Refactored `Plugin`: all of them are part of `Scene` instead of `WebGLRenderer`
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
 * Removed `ImageUtils`: all image manipulations inside `Texture` class
