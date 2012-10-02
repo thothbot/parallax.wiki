@@ -1,7 +1,8 @@
-#### Development version
+#### Development version - v.1.3
 
 * Added `CompressedTexture`
 * Renamed `AbstractShadowLight` to `ShadowLight`
+* Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Refactored `Plugin`: all of them are part of `Scene` instead of `WebGLRenderer`
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
