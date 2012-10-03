@@ -1,6 +1,7 @@
 #### Development version - v.1.3
 
 * Added `CompressedTexture`
+* Added `EllipseCurve`
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Renamed package name for plugins from the `...plugins` to `...plugin`
