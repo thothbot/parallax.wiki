@@ -2,6 +2,7 @@
 
 * Added `CompressedTexture`
 * Added `EllipseCurve`
+* Added API to use `GeometryBuffer`
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Renamed package name for plugins from the `...plugins` to `...plugin`
