@@ -49,3 +49,18 @@ OrthographicCamera camera = new OrthographicCamera(
 ### Cube Camera ###
 
 Cube camera used for rendering cube maps.
+
+```java
+
+// Simple example how to use the camera
+CubeCamera cubeCamera = new CubeCamera( 
+        1,     // near
+        1000,  // far
+        256 ); // cube resolution
+cubeCamera.getRenderTarget().setMinFilter( TextureMinFilter.LINEAR_MIPMAP_LINEAR );
+getScene().add( cubeCamera );
+
+MeshBasicMaterial material = new MeshBasicMaterial(); 
+material.setEnvMap( cubeCamera.getRenderTarget() );
+
+```
