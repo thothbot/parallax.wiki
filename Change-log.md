@@ -3,7 +3,7 @@
 * Added `CompressedTexture`
 * Added `EllipseCurve`
 * Added API to use `GeometryBuffer` for `Mesh` and `ParticeSystem` objects
-* Links to `Canvas3d` removed from `WebGLRenderer`, all widget-related operations in the `RenderingPanel` now
+* Links to `Canvas3d` were removed from `WebGLRenderer`, all widget-related operations in the `RenderingPanel` now
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Renamed package name for plugins from the `...plugins` to `...plugin`
