@@ -3,6 +3,7 @@
 * Added `CompressedTexture`
 * Added `EllipseCurve`
 * Added API to use `GeometryBuffer` for `Mesh` and `ParticeSystem` objects
+* Added `HasEventBus` interface
 * Added `WebGlRendererResizeEvent` and implemented `WebGlRendererResizeHandler` in the `PerspectiveCamera` and `OrthographicCamera` classes
 * Links to `Canvas3d` were removed from `WebGLRenderer`, all widget-related operations in the `RenderingPanel` now
 * Renamed `AbstractShadowLight` to `ShadowLight`
