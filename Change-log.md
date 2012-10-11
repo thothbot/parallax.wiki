@@ -4,7 +4,7 @@
 * Added `EllipseCurve`
 * Added API to use `GeometryBuffer` for `Mesh` and `ParticeSystem` objects
 * Added `HasEventBus` interface
-* Added `WebGlRendererResizeEvent` and implemented `WebGlRendererResizeHandler` in the `PerspectiveCamera` and `OrthographicCamera` classes
+* Added `ViewportResizeEvent` and implemented `ViewportResizeHandler` in the `PerspectiveCamera` and `OrthographicCamera` classes and demos
 * Links to `Canvas3d` were removed from `WebGLRenderer`, all widget-related operations in the `RenderingPanel` now
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
