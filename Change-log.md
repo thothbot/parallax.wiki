@@ -2,7 +2,7 @@
 
 * Added `CompressedTexture`
 * Added `EllipseCurve`
-* Added JSON auto-bean parser to `JSONParser`
+* Added JSON auto-bean parser to `JSONLoader`
 * Added API to use `GeometryBuffer` for `Mesh` and `ParticeSystem` objects
 * Added `HasEventBus` interface
 * Added `ViewportResizeEvent` and implemented `ViewportResizeHandler` in the `PerspectiveCamera` and `OrthographicCamera` classes and demos
