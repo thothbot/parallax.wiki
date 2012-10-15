@@ -2,7 +2,7 @@
 
 * Added `CompressedTexture`
 * Added `EllipseCurve`
-* Added shaders `BrightnessContrastShader` to `postprocessing`
+* Added shaders `BrightnessContrastShader`, `HueSaturationShader` to `postprocessing`
 * Added JSON auto binding to `JSONLoader`
 * Added API to use `GeometryBuffer` for `Mesh` and `ParticeSystem` objects
 * Added `HasEventBus` interface
