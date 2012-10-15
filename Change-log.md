@@ -18,6 +18,7 @@
 * Refactored `ShadowMap` plugin: moved plugin's fields from `WebGLRenderer` to `ShadowMap` class
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
+* Refactored `Postprocessing` plugin: removed `client` package as in all other plugins
 * Removed `ImageUtils`: all image manipulations inside `Texture` class
 
 #### 24 Sep 2012 - v.1.2
