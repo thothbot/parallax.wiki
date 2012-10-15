@@ -11,6 +11,7 @@
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Renamed package name for plugins from the `...plugins` to `...plugin`
+* Renamed `MorphAnimation` to `MorphAnimMesh`
 * Refactored `ShadowMap` plugin: moved plugin's fields from `WebGLRenderer` to `ShadowMap` class
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
