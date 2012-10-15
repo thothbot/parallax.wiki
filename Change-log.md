@@ -8,6 +8,7 @@
 * Added `HasEventBus` interface
 * Added `ViewportResizeEvent` and implemented `ViewportResizeHandler` in the `PerspectiveCamera` and `OrthographicCamera` classes and demos
 * Added graph for FPS and MS to the debugger
+* Added `angleTo` to `Vector3`
 * Links to `Canvas3d` were removed from `WebGLRenderer`, all widget-related operations in the `RenderingPanel` now
 * Renamed `AbstractShadowLight` to `ShadowLight`
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
