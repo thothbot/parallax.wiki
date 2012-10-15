@@ -12,7 +12,7 @@
 * Renamed `FogSimple` to `Fog` and abstract `Fog` to `FogAbstract`
 * Renamed package name for plugins from the `...plugins` to `...plugin`
 * Renamed `MorphAnimation` to `MorphAnimMesh`
-* Renamed `ScreenShader` to `CopyShader`, `FxaaShader` to `FXAAShader`, `DofMipmapShader` to `DOFMipMapShader` in the `postprocessing`
+* Renamed `ScreenShader` to `CopyShader`, `FxaaShader` to `FXAAShader`, `DofMipmapShader` to `DOFMipMapShader`, `DotscreenShader` to `DotScreenShader` in the `postprocessing`
 * Refactored `ShadowMap` plugin: moved plugin's fields from `WebGLRenderer` to `ShadowMap` class
 * Refactored GL2 Enums
 * Refactored `Animation.onStop()`: now it is not `abstract`
