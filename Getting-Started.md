@@ -90,16 +90,6 @@ Add the following code in the class `Myproject.java`:
 class MyScene extends AnimatedScene {
 
    @Override
-   protected void loadCamera() {
-       // Sets up default camera for the Animation	
-   }
-
-   @Override
-   protected void onStop() {
-       // Called immediately after the animation is stopped.		
-   }
-
-   @Override
    protected void onStart() {
        // Called before the animation starts. The Scene should be defined here.	
    }	
@@ -114,13 +104,14 @@ class MyScene extends AnimatedScene {
 Ok, lets create a default camera which the renderer will use in the animation.
 
 ```java
+   PerspectiveCamera camera;
+
    @Override
-   protected void loadCamera() {
+   protected void onStart() {
        // Loads default camera for the Animation
-       setCamera(
-          new PerspectiveCamera(
+       camera = new PerspectiveCamera(
              70, // field of view
-             getRenderer().getCanvas().getAspectRation(), // aspect ratio 
+             getRenderer().getAbsoluteAspectRation(), // aspect ratio 
              1, // near
              1000 // far 
           ));
@@ -129,9 +120,7 @@ Ok, lets create a default camera which the renderer will use in the animation.
 
 The first parameter passed determines how wide the field of view is. The second parameter is the aspect ratio which is calculated by dividing the viewing area's width by its height. The third and fourth parameters specify cut-off points for objects in the camera's view. If an object's distance from the camera does not fall in the range between NEAR and FAR then that object is not rendered. 
 
-We will not use `onStop()` method so lets keep it blank.
-
-Then we should set up the Scene in the `onStart()` method. Lets create a red wireframe cube that is 200 units wide, tall and deep, adds the Mesh basic material, and adds it to the scene.
+Then we should set up the Scene in the `onStart()` method too. Lets create a red wireframe cube that is 200 units wide, tall and deep, adds the Mesh basic material, and adds it to the scene.
 
 ```java
 class MyScene extends AnimatedScene {
@@ -140,9 +129,15 @@ class MyScene extends AnimatedScene {
 /* .... skipped .... */
    @Override
    protected void onStart() {
-      // Called before the animation starts. The Scene should be defined here.
-      getCamera().getPosition().setZ(400);
-      getScene().addChild(getCamera());
+      // Loads default camera for the Animation
+      camera = new PerspectiveCamera(
+             70, // field of view
+             getRenderer().getAbsoluteAspectRation(), // aspect ratio 
+             1, // near
+             1000 // far 
+          ));
+
+      camera.getPosition().setZ(400);
 
       CubeGeometry geometry = new CubeGeometry( 200, 200, 200 );
 
@@ -156,7 +151,7 @@ class MyScene extends AnimatedScene {
 }
 ```
 
-The first line sets the camera's Z coordinates. Then we created material, mesh object and added it into scene.
+The second statement sets the camera's Z coordinates. Then we created material, mesh object and added it into scene.
 
 Ok, lets animate the cube. Updated method `onUpdate(double duration)` in the `MyScene` class as the following:
 
@@ -165,6 +160,8 @@ Ok, lets animate the cube. Updated method `onUpdate(double duration)` in the `My
 protected void onUpdate(double duration) {
    this.mesh.getRotation().setX(this.mesh.getRotation().getX() + 0.005f);
    this.mesh.getRotation().setY(this.mesh.getRotation().getY() + 0.01f);
+
+   getRenderer().render(getScene(), camera);
 }
 ```
 ##Adding RenderingPanel widget
@@ -188,5 +185,3 @@ That's it! Lets start the project and see what we have. You should see something
 ![Wireframe cube](http://thothbot.github.com/parallax/static/wiki/getting_started/wireframe_cube.gif)
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
-
-Download the [source code](http://thothbot.github.com/parallax/static/wiki/getting_started/wireframe_cube_src.zip)
