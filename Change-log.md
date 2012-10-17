@@ -1,4 +1,4 @@
-#### Development version - v.1.3
+#### 17 Oct 2012 - v.1.3
 
 * Added `CompressedTexture`
 * Added `EllipseCurve`
