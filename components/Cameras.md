@@ -1,4 +1,4 @@
-![Class diagram for cameras](http://thothbot.github.com/parallax/static/wiki/components_cameras/cameras_hierarchy.jpg)
+[[images/cameras_hierarchy.jpg]]
 
 Class diagram for cameras
 
@@ -8,7 +8,7 @@ Class diagram for cameras
 
 A camera of class `PerspectiveCamera`  emulates the human eye: objects farther away appear smaller in size. Perspective camera projections are natural in situations where you want to imitate how objects appear to a human observer.
 
-![Perspective Camera](http://thothbot.github.com/parallax/static/wiki/components_cameras/perspective_camera.jpg)
+[[images/perspective_camera.jpg]]
 
 ```java
 
@@ -24,7 +24,7 @@ PerspectiveCamera camera = new PerspectiveCamera(
 
 In contrast to perspective cameras, cameras of class `OrthographicCamera` produce parallel projections, with no distortions for distance. Orthographic cameras are useful for precise design work, where visual distortions would interfere with exact measurement.
 
-![Orthographic Camera](http://thothbot.github.com/parallax/static/wiki/components_cameras/orthographic_camera.jpg)
+[[images/orthographic_camera.jpg]]
 
 ```java
 
