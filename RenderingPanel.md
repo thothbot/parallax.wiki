@@ -8,14 +8,14 @@ RenderingPanel renderingPanel = new RenderingPanel();
 
 Then you should set the widget to the parent widget, root-element or page div-element.
 
-Next example shows how to set the widget to the parent widget. In this example Parent widget *should implements* `RequiresResize` interface
+Next example shows how to set the widget to the parent widget. In this example Parent widget *should implement* `RequiresResize` interface
 
 ```java
 RenderingPanel renderingPanel = new RenderingPanel();
 examplePanel.setWidget(renderingPanel);
 ```
 
-In this example widget is used in the page root-element. `RootLayoutPanel` implements `RequiresResize`
+In the next example widget is used in the page root-element. `RootLayoutPanel` implements `RequiresResize`
 
 ```java
 RenderingPanel renderingPanel = new RenderingPanel();
