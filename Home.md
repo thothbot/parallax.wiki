@@ -2,8 +2,8 @@
 
 ## Getting Started
 
-[[API Reference | http://thothbot.github.com/parallax/docs]]
-[[Creating a new application | NewApplication]]
+* [[API Reference | http://thothbot.github.com/parallax/docs]]
+* [[Creating a new application | NewApplication]]
 
 ## Detailed topics
 
@@ -14,4 +14,4 @@
 
 ## Development
 
-[Change log](http://github.com/thothbot/parallax/wiki/Change-log)
+* [Change log](http://github.com/thothbot/parallax/wiki/Change-log)
