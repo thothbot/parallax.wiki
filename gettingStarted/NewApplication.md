@@ -1,3 +1,5 @@
+# Creating a new application
+
 Let's do few easy steps to create the first 3D Scene.
 
 ## Create new GWT web application project
@@ -182,6 +184,6 @@ public void onModuleLoad() {
 
 That's it! Lets start the project and see what we have. You should see something like this
 
-![Wireframe cube](http://thothbot.github.com/parallax/static/wiki/getting_started/wireframe_cube.gif)
+[[images/wireframe_cube.gif]]
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
