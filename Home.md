@@ -6,8 +6,9 @@
 
 ## Getting Started
 
-* [[Creating a new application | NewApplication]]
-* [[API Reference | http://thothbot.github.com/parallax/docs]]
+* [[Installing Parallax| Installing]]
+* [[Creating a new application| NewApplication]]
+* [[API Reference| http://thothbot.github.com/parallax/docs]]
 
 ## Detailed topics
 
