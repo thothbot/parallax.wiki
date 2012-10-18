@@ -4,7 +4,7 @@
 
 [[Creating a new application | NewApplication]]
 
-**Components**
+**Detailed topics**
 
 * [[RenderingPanel]]
 * [[Cameras]]
