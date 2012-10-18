@@ -54,3 +54,80 @@ Window.addResizeHandler(new ResizeHandler() {
 });
 
 ```
+
+#### Events ####
+
+RenderingPanel signals few events
+
+##### SceneLoadingEvent #####
+
+Signals two times:
+* When scene is attached to the `RenderingPanel` by calling `renderingPanel.setAnimatedScene()`
+* Before rendering the first frame 
+
+```java
+public class MyClass implements SceneLoadingHandler
+{
+    public MyClass()
+    {
+         RenderingPanel renderingPanel = new RenderingPanel();
+         renderingPanel.addSceneLoadingHandler(this);
+    }
+
+    @Override
+    public void onSceneLoading(SceneLoadingEvent event)
+    {
+         if(event.isLoaded())
+	 {
+	     /* code when scene is loaded */
+         }
+	 else
+	 {
+	     /* code when scene is attached to the RenderingPanel */
+	 }
+    }
+}
+
+```
+
+##### AnimationReadyEvent #####
+
+Signals when the animation is set to the RenderingPanel and before rendering the first frame.
+
+```java
+public class MyClass implements AnimationReadyHandler
+{
+    public MyClass()
+    {
+         RenderingPanel renderingPanel = new RenderingPanel();
+         renderingPanel.addAnimationReadyHandler(this);
+    }
+
+    @Override
+    public void onAnimationReady(AnimationReadyEvent event)
+    {
+         /* code */
+    }
+}
+```
+
+##### Canvas3dErrorEvent #####
+
+Signals when browser has problems with WebGL.
+
+```java
+public class MyClass implements Context3dErrorHandler
+{
+    public MyClass()
+    {
+         RenderingPanel renderingPanel = new RenderingPanel();
+         renderingPanel.addCanvas3dErrorHandler(this);
+    }
+
+    @Override
+    public void onContextError(Context3dErrorEvent event)
+    {
+         /* code */
+    }
+}
+```
