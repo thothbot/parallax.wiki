@@ -1,8 +1,8 @@
 [API Reference](http://thothbot.github.com/parallax/docs)
 
-**Articles**
+**Getting Started**
 
-[Getting Started](http://github.com/thothbot/parallax/wiki/Getting-Started)
+[[Creating a new application | NewApplication]]
 
 **Components**
 
