@@ -5,7 +5,7 @@
 >
 > More documentation see in the [[API Reference|http://thothbot.github.com/parallax/docs]]
 
-All the following classes are inherited from the `Geometry` class.
+All the following classes are inherited from the [[Geometry]] class.
 
 ## Circle
 [[http://thothbot.github.com/parallax/static/docs/circle.gif]]
@@ -109,7 +109,7 @@ TorusKnotGeometry geometry = new TorusKnotGeometry(
 
 ## Polyhedron Geometry
 
-`PolyhedronGeometry` is abstract class which is inherited from the `Geometry` class.
+`PolyhedronGeometry` is abstract class which is inherited from the [[Geometry]] class.
 
 This is family of the following classes, which are inherited from the `PolyhedronGeometry`
 
