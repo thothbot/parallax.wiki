@@ -4,13 +4,15 @@
 > All examples are for the complex constructors. Simple constructors are available
 > also. More documentation see in the [[API Reference|http://thothbot.github.com/parallax/docs]]
 
+All the following classes are inherited from the `Geometry` class.
+
 ## Circle
 [[http://thothbot.github.com/parallax/static/docs/circle.gif]]
 
 ```java
 // In this example will be drawn a full circle. 
 CircleGeometry geometry = new CircleGeometry(
-    50    // Sets the starting size for circle.
+    50    // Sets the radius for circle.
     30,   // The number of segments of a circle. The more segments 
           // a circle contains, the smoother its contour will be.
     0,    // Start angle.
@@ -65,7 +67,7 @@ CylinderGeometry geometry = new CylinderGeometry(
 
 ```java
 SphereGeometry geometry = new SphereGeometry(
-    30,   // Sets the starting size for a sphere
+    30,   // Sets the radius for sphere
     30,   // The number of segments in a width
     30,   // The number of segments in a height. The more segments 
           // a sphere contains, the smoother its contour will be.
@@ -79,8 +81,30 @@ SphereGeometry geometry = new SphereGeometry(
 ## Torus
 [[http://thothbot.github.com/parallax/static/docs/torus.gif]]
 
+```java
+TorusGeometry geometry = TorusGeometry(
+    30,   // Sets the radius for torus
+    10,   // Sets the radius for torus's tube
+    20,   // The number of segments in a torus's radius.
+    20,   // The number of segments in a torus's tube's radius.
+    Math.PI * 2.0 // The angle of a torus
+);
+```
+
 ## Torus Knot
 [[http://thothbot.github.com/parallax/static/docs/torus_knot.gif]]
+
+```java
+TorusKnotGeometry geometry = new TorusKnotGeometry(
+    30,   // Sets the radius for torus knot.
+    10,   // Sets the radius for torus knot's tube.
+    20,   // The number of segments in a torus knot's radius.
+    20,   // The number of segments in a torus knot's tube's radius.
+    2,    // Sets times around its axis of rotational symmetry.
+    3,    // Sets times around a circle in the interior of the torus.
+    1     // Sets the height scale
+);
+```
 
 ## Polyhedron Geometry
 
