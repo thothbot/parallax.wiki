@@ -1,6 +1,7 @@
 ### Getting started
 
 - [[Creating a new application | NewApplication]]
+- [[Parallax modules| Modules]]
 
 ### Detailed topics
 
