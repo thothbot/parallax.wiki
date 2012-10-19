@@ -13,6 +13,36 @@ Basic texture class, which supports the following textures:
 * Canvas 2D textures
 * Video textures
 
+Usage is very simple:
+```java
+
+private static final String image = "./static/textures/ash_uvgrid01.jpg";
+Texture texture = new Texture(image);
+
+```
+
+If you wish to handle image load event you should implement `ImageLoadHandler`:
+
+```java
+
+Texture texture = new Texture(image, new ImageLoadHandler() {
+    @Override
+    void onImageLoad(Texture texture) {
+        /* code */
+    }
+});
+
+```
+
+Also this class has some useful methods:
+
+```java
+
+// Method of enhancing the image quality of texture on surfaces 
+// that are at oblique viewing angles
+texture.setAnisotropy(5);
+```
+
 ### CubeTexture
 
 Cube textures are a set of six two-dimensional texture images mapped onto the six faces of a cube centered at the origin. Cube maps are well suited for mapping a reflection of the environment onto an object. 
