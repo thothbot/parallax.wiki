@@ -9,6 +9,9 @@
 - [[Cameras]]
 - [[Lights]]
 - [[Textures]]
+- [[Geometry]]
+    - [[Built-in Geometries|Geometries]]
+    - [[Parametric Geometry|ParametricGeometry]]
 
 ### Additional documentation
 
