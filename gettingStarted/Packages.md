@@ -1,6 +1,6 @@
 # Parallax packages
 
-Parallax divided into few packages.
+Parallax divided into few main packages.
 
 [[images/modules.jpg]] 
 
