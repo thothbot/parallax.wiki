@@ -47,6 +47,19 @@ texture.setAnisotropy(5);
 
 Cube textures are a set of six two-dimensional texture images mapped onto the six faces of a cube centered at the origin. Cube maps are well suited for mapping a reflection of the environment onto an object. 
 
+To use this class you should create new folder where need to put six texture files which are named as the following or similar:
+
+``nx.jpg, ny.jpg, nz.jpg, px.jpg, py.jpg, pz.jpg``
+
+Then call class constructor:
+
+```java
+
+private static final String textures = "./static/textures/cube/pisa/*.png";
+CubeTexture textureCube = new CubeTexture( textures );
+
+```
+
 ### DataTexture
 
 Data texture is `Uint8Array` where you can set a color of each pixel.
