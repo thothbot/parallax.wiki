@@ -48,6 +48,18 @@ CubeGeometry geometry = new CubeGeometry(
 ## Cylinder
 [[http://thothbot.github.com/parallax/static/docs/cylinder.gif]]
 
+```java
+CylinderGeometry geometry = new CylinderGeometry(
+    20,   // Sets the top radius.
+    20,   // Sets the bottom radius.
+    20,   // Sets the height of a cylinder.
+    30,   // The number of segments of top and bottom circles. The more segments 
+          // a circle contains, the smoother its contour will be. 
+    1,    // The number of segments in a height.
+    false // If true, top and bottom circles will not bce drawn.
+);
+```
+
 ## Sphere
 [[http://thothbot.github.com/parallax/static/docs/sphere.gif]]
 
