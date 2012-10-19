@@ -33,7 +33,7 @@ Parallax uses GWT [[logging| https://developers.google.com/web-toolkit/doc/lates
 To enable it in your project you should make the following changes in your GWT configuration file:
 
 ```xml
-  <!--   Loggin -->
+  <!--   Logging -->
   <inherits name="com.google.gwt.logging.Logging"/>
   <set-property name="gwt.logging.enabled" value="TRUE"/> 
   <set-property name="gwt.logging.logLevel" value="ALL"/>
