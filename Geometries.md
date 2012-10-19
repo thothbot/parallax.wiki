@@ -85,8 +85,8 @@ SphereGeometry geometry = new SphereGeometry(
 TorusGeometry geometry = TorusGeometry(
     30,   // Sets the radius for torus
     10,   // Sets the radius for torus's tube
-    20,   // The number of segments in a torus's radius.
-    20,   // The number of segments in a torus's tube's radius.
+    20,   // The number of segments in a torus radius.
+    20,   // The number of segments in a torus's tube radius.
     Math.PI * 2.0 // The angle of a torus
 );
 ```
@@ -98,23 +98,46 @@ TorusGeometry geometry = TorusGeometry(
 TorusKnotGeometry geometry = new TorusKnotGeometry(
     30,   // Sets the radius for torus knot.
     10,   // Sets the radius for torus knot's tube.
-    20,   // The number of segments in a torus knot's radius.
-    20,   // The number of segments in a torus knot's tube's radius.
-    2,    // Sets times around its axis of rotational symmetry.
-    3,    // Sets times around a circle in the interior of the torus.
+    20,   // The number of segments in a torus knot radius.
+    20,   // The number of segments in a torus knot's tube radius.
+    2,    // Sets knot winds times around its axis of rotational symmetry.
+    3,    // Sets knot winds times around a circle in the interior of the torus.
     1     // Sets the height scale
 );
 ```
 
 ## Polyhedron Geometry
 
-This is family of the following classes
+`PolyhedronGeometry` is inherited from the `Geometry` class.
+
+This is family of the following classes, which are inherited from the `PolyhedronGeometry`
 
 ### Tetrahedron
 [[http://thothbot.github.com/parallax/static/docs/tetrahedron.gif]]
 
+```java
+TetrahedronGeometry geometry = new TetrahedronGeometry(
+    30,   // Sets the radius of tetrahedron 
+    0     // Sets the frequency of decomposition
+);
+```
+
 ### Octahedron
 [[http://thothbot.github.com/parallax/static/docs/octahedron.gif]]
 
+```java
+OctahedronGeometry geometry = new OctahedronGeometry(
+    30,   // Sets the radius of octahedron 
+    0     // Sets the frequency of decomposition
+);
+```
+
 ### Icosahedron
 [[http://thothbot.github.com/parallax/static/docs/icosahedron.gif]]
+
+```java
+IcosahedronGeometry geometry = new IcosahedronGeometry(
+    30,   // Sets the radius of icosahedron
+    0     // Sets the frequency of decomposition
+);
+```
