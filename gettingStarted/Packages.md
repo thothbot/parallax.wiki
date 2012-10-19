@@ -1,10 +1,20 @@
-# Parallax modules
+# Parallax packages
 
-Parallax divided into few modules.
+Parallax divided into few packages.
 
 [[images/modules.jpg]] 
 
 ## core
+
+This is the main Parallax package. Usage is described on the [[Creating a new applicaion| NewApplication]].
+
+In the GWT configuration file add the following:
+
+```xml
+
+<inherits name="thothbot.parallax.core.Core"/>
+
+```
 
 
 
@@ -14,7 +24,7 @@ Contains API to load external 3D objects which are saved in COLLADA and three.js
 
 To use three.js JSON file you should use Blender export [[script| https://github.com/mrdoob/three.js/issues/143]].
 
-To use loaders in your project you should import this module in the GWT configuration file:
+To use loaders in your project you should import this package in the GWT configuration file:
 
 ```xml
 
@@ -33,7 +43,7 @@ To do this:
 
 Here are different WebGL renderer plugins, which will be described separately. 
 
-To use plugins in your project you should import necessary plugin in the GWT configuration file:
+To use plugins in your project you should import necessary plugin's package in the GWT configuration file:
 
 ```xml
 
