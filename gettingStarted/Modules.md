@@ -12,6 +12,8 @@ Parallax divided into few modules.
 
 Contains API to load external 3D objects which are saved in COLLADA and three.js JSON formats.
 
+To use three.js JSON file use should Blender export [[script| https://github.com/mrdoob/three.js/issues/143]].
+
 To use loaders in your project you should import this module in the GWT configuration file:
 
 ```xml
