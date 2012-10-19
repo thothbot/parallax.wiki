@@ -11,7 +11,7 @@
 // In this example will be drawn a full circle. 
 CircleGeometry geometry = new CircleGeometry(
     50              // Sets the starting size for circle.
-    8,              // The number of segments of a circle. The more segments 
+    30,             // The number of segments of a circle. The more segments 
                     // a circle contains, the smoother its contour will be.
     0,              // Start angle.
     Math.PI * 2.0   // The length of the angle. 
@@ -26,13 +26,24 @@ CircleGeometry geometry = new CircleGeometry(
 PlaneGeometry geometry = new PlaneGeometry(
     10,  // Sets the width of a plane
     10,  // Sets the height of a plane
-    1,   // The number of segments in width
-    1    // The number of segments in height
+    1,   // The number of segments in a width
+    1    // The number of segments in a height
 );
 ```
 
 ## Cube
 [[http://thothbot.github.com/parallax/static/docs/cube.gif]]
+
+```java
+CubeGeometry geometry = new CubeGeometry(
+    10,  // Sets the width of a cube
+    10,  // Sets the height of a cube
+    10,  // Sets the depth of a cube
+     1,  // The number of segments in a width
+     1,  // The number of segments in a height
+     1   // The number of segments in a depth
+);
+```
 
 ## Cylinder
 [[http://thothbot.github.com/parallax/static/docs/cylinder.gif]]
