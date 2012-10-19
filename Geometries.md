@@ -9,16 +9,12 @@
 
 ```java
 CircleGeometry geometry = new CircleGeometry(
-    // Sets the starting size for Circle
-    50
-    // The number of segments of a circle. The more segments 
-    // a circle contains, the smoother its contour will be
-    8,
-    // Start angle
-    0, 
-    // The length of the angle. 
-    // In this example will be drawn a full circle. 
-    Math.PI * 2.0
+    50              // Sets the starting size for Circle
+    8,              // The number of segments of a circle. The more segments 
+                    // a circle contains, the smoother its contour will be
+    0,              // Start angle
+    Math.PI * 2.0   // The length of the angle. 
+                    // In this example will be drawn a full circle. 
 );
 ```
 
