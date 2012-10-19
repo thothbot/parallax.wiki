@@ -20,7 +20,7 @@ Then go to `Build Path` -> `Configure Build Path...`. At the `Libraries` tab cli
 
 ## GWT configuration file
 
-You should import to your GWT application project as minimum one Parallax [[package | Packages]]
+You should import into your GWT application project as minimum one Parallax [[package | Packages]]
 
 ```xml
 <inherits name="thothbot.parallax.core.Core"/>
