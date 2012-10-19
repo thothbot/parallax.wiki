@@ -1,8 +1,8 @@
 # Creating a new application
 
-## Create new GWT web application project
+## Create a new GWT web application project
 
-Let's do few easy steps to create the first 3D Scene.
+Let's do few easy steps to create a first 3D Scene.
 
 **Project name:** `getting_started`
 

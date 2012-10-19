@@ -8,6 +8,7 @@
 
 * [[Installing Parallax| Installing]]
 * [[Creating a new application| NewApplication]]
+* [[Parallax packages| Packages]]
 * [[API Reference| http://thothbot.github.com/parallax/docs]]
 
 ## Detailed topics
