@@ -40,11 +40,25 @@ public Vector3 run(double u, double v)
 
 ## Built-In Geometries 
 
+This is family of the following classes, which are inherited from the `ParametricGeometry`
+
 ### Klein bottle 
 [[http://thothbot.github.com/parallax/static/docs/klein_bottle.gif]]
+
+```java
+ KleinParametricGeometry geometry = new KleinParametricGeometry(10, 20);
+```
 
 ### Flat Mobius strip
 [[http://thothbot.github.com/parallax/static/docs/mobius_strip.gif]]
 
+```java
+ MobiusParametricGeometry geometry = new MobiusParametricGeometry(10, 20);
+```
+
 ### Mobius 3D
 [[http://thothbot.github.com/parallax/static/docs/mobius_3d.gif]]
+
+```java
+ Mobius3dParametricGeometry geometry = new Mobius3dParametricGeometry(10, 20);
+```
