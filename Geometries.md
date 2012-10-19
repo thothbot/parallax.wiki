@@ -10,10 +10,10 @@
 ```java
 // In this example will be drawn a full circle. 
 CircleGeometry geometry = new CircleGeometry(
-    50              // Sets the starting size for circle.
-    30,             // The number of segments of a circle. The more segments 
-                    // a circle contains, the smoother its contour will be.
-    0,              // Start angle.
+    50    // Sets the starting size for circle.
+    30,   // The number of segments of a circle. The more segments 
+          // a circle contains, the smoother its contour will be.
+    0,    // Start angle.
     Math.PI * 2.0   // The length of the angle. 
 );
 ```
@@ -24,10 +24,10 @@ CircleGeometry geometry = new CircleGeometry(
 ```java
 // Lets draw a square plane
 PlaneGeometry geometry = new PlaneGeometry(
-    10,  // Sets the width of a plane
-    10,  // Sets the height of a plane
-    1,   // The number of segments in a width
-    1    // The number of segments in a height
+    10,   // Sets the width of a plane
+    10,   // Sets the height of a plane
+     1,   // The number of segments in a width
+     1    // The number of segments in a height
 );
 ```
 
@@ -36,12 +36,12 @@ PlaneGeometry geometry = new PlaneGeometry(
 
 ```java
 CubeGeometry geometry = new CubeGeometry(
-    10,  // Sets the width of a cube
-    10,  // Sets the height of a cube
-    10,  // Sets the depth of a cube
-     1,  // The number of segments in a width
-     1,  // The number of segments in a height
-     1   // The number of segments in a depth
+    10,   // Sets the width of a cube
+    10,   // Sets the height of a cube
+    10,   // Sets the depth of a cube
+     1,   // The number of segments in a width
+     1,   // The number of segments in a height
+     1    // The number of segments in a depth
 );
 ```
 
@@ -56,12 +56,25 @@ CylinderGeometry geometry = new CylinderGeometry(
     30,   // The number of segments of top and bottom circles. The more segments 
           // a circle contains, the smoother its contour will be. 
     1,    // The number of segments in a height.
-    false // If true, top and bottom circles will not bce drawn.
+    false // If true, top and bottom circles will not be drawn.
 );
 ```
 
 ## Sphere
 [[http://thothbot.github.com/parallax/static/docs/sphere.gif]]
+
+```java
+SphereGeometry geometry = new SphereGeometry(
+    30,   // Sets the starting size for a sphere
+    30,   // The number of segments in a width
+    30,   // The number of segments in a height. The more segments 
+          // a sphere contains, the smoother its contour will be.
+    0,    // Start horizontal angle 
+    Math.PI * 2,  // The length of the horizontal angle. 
+    0,    // Start vertical angle 
+    Math.PI * 2   // The length of the vertical angle. 
+);
+```
 
 ## Torus
 [[http://thothbot.github.com/parallax/static/docs/torus.gif]]
