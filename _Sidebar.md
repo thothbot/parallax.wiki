@@ -13,4 +13,5 @@
 ### Additional documentation
 
 - [[API Reference | http://thothbot.github.com/parallax/docs]]
+- [[Demo | http://thothbot.github.com/parallax/demo/index.html]]
 - [[Change log|http://github.com/thothbot/parallax/wiki/Change-log]]
