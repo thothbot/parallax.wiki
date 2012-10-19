@@ -20,7 +20,7 @@ Then go to `Build Path` -> `Configure Build Path...`. At the `Libraries` tab cli
 
 ## GWT configuration file
 
-You should import into your GWT application project as minimum one Parallax [[package | Packages]]
+You should import into your GWT application project as minimum one Parallax [[package | Packages]].
 
 ```xml
 <inherits name="thothbot.parallax.core.Core"/>
@@ -28,9 +28,9 @@ You should import into your GWT application project as minimum one Parallax [[pa
 
 ### Logging
 
-Parallax uses GWT [[loggin| https://developers.google.com/web-toolkit/doc/latest/DevGuideLogging]]
+Parallax uses GWT [[logging| https://developers.google.com/web-toolkit/doc/latest/DevGuideLogging]].
 
-To enable it in you project you should make the following changes in your GWT configuration file
+To enable it in your project you should make the following changes in your GWT configuration file:
 
 ```xml
   <!--   Loggin -->
