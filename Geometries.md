@@ -1,7 +1,26 @@
 # Built-in Geometries
 
+> Here are described how to use built-in geometries. 
+> All examples are for the complex constructors. Simple constructors are available
+> also. More documentation see in the [[API Reference|http://thothbot.github.com/parallax/docs]]
+
 ## Circle
 [[http://thothbot.github.com/parallax/static/docs/circle.gif]]
+
+```java
+CircleGeometry geometry = new CircleGeometry(
+    // Sets the starting size for Circle
+    50
+    // The number of segments of a circle. The more segments 
+    // a circle contains, the smoother its contour will be
+    8,
+    // Start angle
+    0, 
+    // The length of the angle. 
+    // In this example will be drawn a full circle. 
+    Math.PI * 2.0
+);
+```
 
 ## Plane
 [[http://thothbot.github.com/parallax/static/docs/plane.gif]]
