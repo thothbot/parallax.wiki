@@ -146,7 +146,7 @@ class MyScene extends AnimatedScene {
       material.setWireframe( true );
 
       this.mesh = new Mesh(geometry, material);
-      getScene().addChild(mesh);
+      getScene().add(mesh);
    }		
 }
 ```
