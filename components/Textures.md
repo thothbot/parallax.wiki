@@ -4,11 +4,11 @@ Using textures, you can create a table with a wood grain, an orange with a dimpl
 
 Class diagram for textures
 
-## Classes
+## Description
 
 ### Texture
 
-Basic texture class, which supports the following textures
+Basic texture class, which supports the following textures:
 * 2D textures
 * Canvas 2D textures
 * Video textures
