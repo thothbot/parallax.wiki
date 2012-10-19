@@ -1,6 +1,6 @@
 # Geometry
 
-`Geometry` is based class for all geometries.
+`Geometry` is based class for all [[geometries]].
 
 ```java
 // Here we create triangle geometry
