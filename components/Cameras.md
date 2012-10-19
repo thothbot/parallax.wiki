@@ -2,9 +2,9 @@
 
 Class diagram for cameras
 
-#### Description ####
+## Description 
 
-### Perspective Camera ###
+### Perspective Camera
 
 A camera of class `PerspectiveCamera`  emulates the human eye: objects farther away appear smaller in size. Perspective camera projections are natural in situations where you want to imitate how objects appear to a human observer.
 
@@ -20,7 +20,7 @@ PerspectiveCamera camera = new PerspectiveCamera(
 
 ```
 
-### Orthographic Camera ###
+### Orthographic Camera
 
 In contrast to perspective cameras, cameras of class `OrthographicCamera` produce parallel projections, with no distortions for distance. Orthographic cameras are useful for precise design work, where visual distortions would interfere with exact measurement.
 
@@ -46,7 +46,7 @@ OrthographicCamera camera = new OrthographicCamera(
 
 ```
 
-### Cube Camera ###
+### Cube Camera
 
 Cube camera used for rendering cube maps.
 
