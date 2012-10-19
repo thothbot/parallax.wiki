@@ -30,9 +30,13 @@ Lets implement `ParametricFunction` interface and write function to create a sph
 @Override
 public Vector3 run(double u, double v)
 {
-    double x = sin(u) * cos(v)
-    double y = cos(u)
-    double z = -sin(u) * sin(v)
+    u *= Math.PI;
+    v *= 2 * Math.PI;
+
+    double x = size * Math.sin(u) * Math.cos(v);
+    double y = size * Math.sin(u) * Math.sin(v);
+    double z = size * Math.cos(u);
+
     return new Vector3(x, y, z);
 }
 
