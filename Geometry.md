@@ -12,5 +12,5 @@ geometry.getVertices().add( new Vector3( 10, -10, 0 ) );
 geometry.getFaces().add( new Face3( 0, 1, 2 ) );  
 
 geometry.computeBoundingSphere();
-}
+
 ```
