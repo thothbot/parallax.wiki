@@ -3,7 +3,7 @@
 `Geometry` is based class for all [[geometries]].
 
 ```java
-// Here we create triangle geometry
+// Lets create triangle geometry
 Geometry geometry = new Geometry();
 
 geometry.getVertices().add( new Vector3( -10, 10, 0 ) ); 
