@@ -18,8 +18,8 @@
 * [[Lights]]
 * [[Textures]]
 * [[Geometry]]
-** [[Built-in Geometries|Geometries]]
-** [[Parametric Geometry|ParametricGeometry]]
+    * [[Built-in Geometries|Geometries]]
+    * [[Parametric Geometry|ParametricGeometry]]
 
 ## Development
 
