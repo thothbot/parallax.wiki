@@ -18,14 +18,14 @@ To use loaders in your project you should import this module in the GWT configur
 
 <inherits name="thothbot.parallax.loader.Loader"/>
 
-``` 
+```
 
 JSON loader uses GWT `AutoBean`. GWT 2.4 requires to import additional java package `gwt-servlet-deps.jar` in your project.
 
 To do this:
 
-# Copy `gwt-servlet-deps.jar` from GWT SDK installation folder to `war/WEB-INF/lib` in your project.
-# Import that `jar` in the project's build path. Go to `Build path` -> `Configure Build path...` -> `Libraries` -> `Add external JARs`
+* Copy `gwt-servlet-deps.jar` from GWT SDK installation folder to `war/WEB-INF/lib` in your project.
+* Import that `jar` in the project's build path. Go to `Build path` -> `Configure Build path...` -> `Libraries` -> `Add external JARs`
 
 ## plugins
 
@@ -39,4 +39,4 @@ To use plugins in your project you should import necessary plugin in the GWT con
 <inherits name="thothbot.parallax.plugins.lensflare.LensFlare"/>
 <inherits name="thothbot.parallax.plugins.sprite.Sprite"/>
 
-``` 
+```
