@@ -108,7 +108,7 @@ TorusKnotGeometry geometry = new TorusKnotGeometry(
 
 ## Polyhedron Geometry
 
-`PolyhedronGeometry` is inherited from the `Geometry` class.
+`PolyhedronGeometry` is abstract class which is inherited from the `Geometry` class.
 
 This is family of the following classes, which are inherited from the `PolyhedronGeometry`
 
