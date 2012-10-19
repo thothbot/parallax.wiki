@@ -2,7 +2,7 @@
 
 > Parallax is a high-productivity Google Web Toolkit 3D library that integrates the components and APIs you need for modern 3D web application content. 
 >
-> Play is based on the three.js library. The most methods and objects are equivalent three.js for the back compatibility. 
+> Parallax is based on the three.js library. The most methods and objects are equivalent three.js for the back compatibility. 
 
 ## Getting Started
 
