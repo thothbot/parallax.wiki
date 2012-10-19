@@ -1,8 +1,9 @@
 # Built-in Geometries
 
 > Here are described how to use built-in geometries. 
-> All examples are for the complex constructors. Simple constructors are available
-> also. More documentation see in the [[API Reference|http://thothbot.github.com/parallax/docs]]
+> All examples are for the complex constructors and all images are given for Mesh objects. Simple constructors are available also. 
+>
+> More documentation see in the [[API Reference|http://thothbot.github.com/parallax/docs]]
 
 All the following classes are inherited from the `Geometry` class.
 
