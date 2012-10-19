@@ -114,7 +114,7 @@ Ok, lets create a default camera which the renderer will use in the animation.
              getRenderer().getAbsoluteAspectRation(), // aspect ratio 
              1, // near
              1000 // far 
-          ));
+          );
    }
 ```
 
@@ -135,7 +135,7 @@ class MyScene extends AnimatedScene {
              getRenderer().getAbsoluteAspectRation(), // aspect ratio 
              1, // near
              1000 // far 
-          ));
+          );
 
       camera.getPosition().setZ(400);
 
