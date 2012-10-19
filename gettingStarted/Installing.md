@@ -14,6 +14,6 @@ Download the latest version of [[Parallax library| http://github.com/thothbot/pa
 
 In Eclipse IDE Create new GWT Application as described [[here|NewApplication]].
 
-Then go to `Build Path` -> `Configure Build Path...`. An the `Libraries` tab click on `Add External JARs` ans find downloaded Parallax library package.
+Then go to `Build Path` -> `Configure Build Path...`. At the `Libraries` tab click on `Add External JARs` ans find downloaded Parallax library package.
 
 [[images/java_build_path.jpg]]
