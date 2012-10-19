@@ -8,18 +8,28 @@
 [[http://thothbot.github.com/parallax/static/docs/circle.gif]]
 
 ```java
+// In this example will be drawn a full circle. 
 CircleGeometry geometry = new CircleGeometry(
-    50              // Sets the starting size for Circle
+    50              // Sets the starting size for circle.
     8,              // The number of segments of a circle. The more segments 
-                    // a circle contains, the smoother its contour will be
-    0,              // Start angle
+                    // a circle contains, the smoother its contour will be.
+    0,              // Start angle.
     Math.PI * 2.0   // The length of the angle. 
-                    // In this example will be drawn a full circle. 
 );
 ```
 
 ## Plane
 [[http://thothbot.github.com/parallax/static/docs/plane.gif]]
+
+```java
+// Lets draw a square plane
+PlaneGeometry geometry = new PlaneGeometry(
+    10,  // Sets the width of a plane
+    10,  // Sets the height of a plane
+    1,   // The number of segments in width
+    1    // The number of segments in height
+);
+```
 
 ## Cube
 [[http://thothbot.github.com/parallax/static/docs/cube.gif]]
