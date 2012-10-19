@@ -16,6 +16,9 @@ In the GWT configuration file add the following:
 
 ```
 
+* `core.client` - contains code which can be launched on the client side only. For example, `Canvas3d`.
+* `core.resources` - contains css, images and other resources, used by client code.
+* `core.shared` - contains code which is independent from side of launching.
 
 
 ## loader
