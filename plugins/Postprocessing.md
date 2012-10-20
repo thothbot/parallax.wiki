@@ -55,15 +55,15 @@ composer.addPass( effect );
 
 ### Dot Screen
 
-Used to produce dots on the image.
+Used to produce dots on the screen.
 
 [[images/dot_screen_pass.jpg]]
 
 ```java
 	DotScreenPass effect = new DotScreenPass( 
-	new Vector2( 0, 0 ), // Sets center 
-	0.5, // Sets angle
-	0.8  // Sets scale
+		new Vector2( 0, 0 ), // Sets center 
+		0.5, // Sets angle
+		0.8  // Sets scale
 	);
 	effect.setRenderToScreen(true);
 	composer.addPass( effect );
@@ -120,6 +120,20 @@ Uniforms:
 	ShaderPass effect = new ShaderPass( new BrightnessContrastShader() );
 	effect.getUniforms().get("brightness").setValue(0.3);
 	effect.getUniforms().get("contrast").setValue(0.5);
+	effect.setRenderToScreen(true);
+```
+### Focus
+
+[[images/focus_shader.jpg]]
+
+Uniforms:
+* screenWidth:
+* screenHeight:
+* sampleDistance:
+* waveFactor:
+
+```java
+	ShaderPass effect = new ShaderPass( new FocusShader() );
 	effect.setRenderToScreen(true);
 ```
 
