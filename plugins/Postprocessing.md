@@ -130,10 +130,27 @@ Used for reduction of an image's brightness or saturation at the periphery compa
 
 Uniforms:
 * offset: 
-* darkness: 0 - 1 (0 is no change, and 1 is darkness)
+* darkness: 0 - 1 (0 is no change, and 1 is maximum darkness)
 
 ```java
 	ShaderPass effect = new ShaderPass( new VignetteShader() );
 	effect.getUniforms().get("offset").setValue(3.5);
+	effect.setRenderToScreen(true);
+```
+
+### Vertical Tilt Shift
+
+Simple fake tilt-shift effect, modulating two pass Gaussian blur (see above) by vertical position.
+Shader uses 9 samples per pass, standard deviation is 2.7.
+ 
+[[images/vertical_tilt_shift_shader.jpg]]
+
+Uniforms:
+* v: parameters should be set to "1 / width" and "1 / height"
+* r: parameter control where "focused" horizontal line lies
+
+```java
+	ShaderPass effect = new ShaderPass( new VerticalTiltShiftShader() );
+	effect.getUniforms().get("v").setValue(1.0/100.0);
 	effect.setRenderToScreen(true);
 ```
