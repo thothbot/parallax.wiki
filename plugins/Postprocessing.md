@@ -53,6 +53,22 @@ BloomPass effect = new BloomPass( 1.3 );
 composer.addPass( effect );
 ```
 
+### Dot Screen
+
+Used to produce dots on the image.
+
+[[images/dot_screen_pass.jpg]]
+
+```java
+	DotScreenPass effect = new DotScreenPass( 
+	new Vector2( 0, 0 ), // Sets center 
+	0.5, // Sets angle
+	0.8  // Sets scale
+	);
+	effect.setRenderToScreen(true);
+	composer.addPass( effect );
+```
+
 ### Film
 
 This pass produces an analogue noise overlay similar to a film grain / TV static
