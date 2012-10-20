@@ -5,7 +5,7 @@ This is renderer plugin which is used to add additional rendering effects.
 ## How to use
 
 To use Post-processing you should do the following:
-* Plugin initialization in the `AnimatedScene` instance:
+* Initialize the plugin in the `AnimatedScene` instance:
     ```java
     /* skipped */
     @Override
@@ -33,7 +33,7 @@ To use Post-processing you should do the following:
     composer.addPass( effectCopy );
     ```
 
-* Do not forgot to add `render()` method and clear():
+* Do not forget to add `render()` method and clear():
     ```java
     @Override
 	protected void onUpdate(double duration) {
