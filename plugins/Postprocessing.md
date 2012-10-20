@@ -33,6 +33,15 @@ To use Post-processing you should do the following:
     composer.addPass( effectCopy );
     ```
 
+* Do not forgot to add `render()` method and clear():
+    ```java
+    @Override
+	protected void onUpdate(double duration) {
+		getRenderer().clear();
+		getRenderer().render(getScene(), camera);
+	}
+    ```
+
 ## Available passes
 
 ### Bloom
