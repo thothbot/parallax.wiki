@@ -1,8 +1,8 @@
 # Post-processing
 
-This is renderer plugin which is used to add additional effects.
+This is renderer plugin which is used to add additional rendering effects.
 
-To use Post-processing you need do the following steps:
+To use Post-processing you should do the following:
 * Plugin initialization in the `AnimatedScene` instance:
     ```java
     /* skipped */
