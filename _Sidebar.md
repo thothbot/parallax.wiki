@@ -12,6 +12,8 @@
 - [[Geometry]]
     - [[Built-in Geometries|Geometries]]
     - [[Parametric Geometry|ParametricGeometry]]
+- [[Plugins]]
+    - [[Post-processing|Postprocessing]]
 
 ### Additional documentation
 
