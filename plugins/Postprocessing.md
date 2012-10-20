@@ -80,7 +80,7 @@ Used to pass any shaders
 Used for effect of the partial or complete skipping of the bleaching function during the processing of a color film. 
 The result is a black and white image over a color image. 
 
-[[bleach_bypass_shader.jpg]]
+[[images/bleach_bypass_shader.jpg]]
 
 Uniforms:
 * opacity:
