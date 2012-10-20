@@ -21,3 +21,12 @@ To use Post-processing you need do the following steps:
     ```java
     getRenderer().setAutoClear(false);
     ```
+* Add interesting post-processor pass/es:
+    ```java
+    BloomPass effectBloom = new BloomPass( 1.3 );
+    ShaderPass effectCopy = new ShaderPass( new CopyShader() );
+    effectCopy.setRenderToScreen(true);
+
+    composer.addPass( effectBloom );
+    composer.addPass( effectCopy );
+    ```
