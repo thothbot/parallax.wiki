@@ -121,3 +121,19 @@ The pyramid filter is separable and is applied as two perpendicular triangle fil
 	effect.getUniforms().get("delta").setValue(new Vector2( 0.1, 0.1 ));
 	effect.setRenderToScreen(true);
 ```
+
+### Vignette
+
+Used for reduction of an image's brightness or saturation at the periphery compared to the image center.
+
+[[images/vignette_shader.jpg]]
+
+Uniforms:
+* offset: 
+* darkness: 0 - 1 (0 is no change, and 1 is darkness)
+
+```java
+	ShaderPass effect = new ShaderPass( new VignetteShader() );
+	effect.getUniforms().get("offset").setValue(3.5);
+	effect.setRenderToScreen(true);
+```
