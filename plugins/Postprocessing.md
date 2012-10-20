@@ -53,7 +53,7 @@ BloomPass effect = new BloomPass( 1.3 );
 composer.addPass( effect );
 ```
 
-## Film
+### Film
 
 This pass produces an analogue noise overlay similar to a film grain / TV static
 
@@ -69,4 +69,23 @@ FilmPass effect = new FilmPass(
 composer.addPass( effect );
 ```
 
-## Shader pass
+### Shader
+
+Used to pass any shaders
+
+## Built-In post-processing shaders
+
+### BrightnessContrastShader
+
+Used for brightness and contrast adjustment
+
+[[images/brightness_contrast_shader.jpg]]
+
+```java
+    ShaderPass effect = new ShaderPass( new BrightnessContrastShader() );
+    // Sets brightness: -1 to 1 (-1 is solid black, 0 is no change, and 1 is solid white)
+	effect.getUniforms().get("brightness").setValue(0.3);
+	// Sets contrast: -1 to 1 (-1 is solid gray, 0 is no change, and 1 is maximum contrast)
+	effect.getUniforms().get("contrast").setValue(0.5);
+	effect.setRenderToScreen(true);
+```
