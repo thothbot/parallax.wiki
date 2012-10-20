@@ -108,33 +108,17 @@ Uniforms:
 	effect.setRenderToScreen(true);
 ```
 
-### Triangle Blur
+### Sepia
 
-This is a basic blur filter, which convolves the image with a pyramid filter. 
-The pyramid filter is separable and is applied as two perpendicular triangle filters.
- 
-[[images/triangle_blur_shader.jpg]]
+Sepia tone shader.
 
-
-```java
-	ShaderPass effect = new ShaderPass( new TriangleBlurShader() );
-	effect.getUniforms().get("delta").setValue(new Vector2( 0.1, 0.1 ));
-	effect.setRenderToScreen(true);
-```
-
-### Vignette
-
-Used for reduction of an image's brightness or saturation at the periphery compared to the image center.
-
-[[images/vignette_shader.jpg]]
+[[images/sepia_shader.jpg]]
 
 Uniforms:
-* offset: 
-* darkness: 0 - 1 (0 is no change, and 1 is maximum darkness)
+* amount:
 
 ```java
-	ShaderPass effect = new ShaderPass( new VignetteShader() );
-	effect.getUniforms().get("offset").setValue(3.5);
+	ShaderPass effect = new ShaderPass( new SepiaShader() );
 	effect.setRenderToScreen(true);
 ```
 
@@ -169,5 +153,35 @@ Uniforms:
 ```java
 	ShaderPass effect = new ShaderPass( new VerticalTiltShiftShader() );
 	effect.getUniforms().get("v").setValue(1.0/100.0);
+	effect.setRenderToScreen(true);
+```
+
+### Triangle Blur
+
+This is a basic blur filter, which convolves the image with a pyramid filter. 
+The pyramid filter is separable and is applied as two perpendicular triangle filters.
+ 
+[[images/triangle_blur_shader.jpg]]
+
+
+```java
+	ShaderPass effect = new ShaderPass( new TriangleBlurShader() );
+	effect.getUniforms().get("delta").setValue(new Vector2( 0.1, 0.1 ));
+	effect.setRenderToScreen(true);
+```
+
+### Vignette
+
+Used for reduction of an image's brightness or saturation at the periphery compared to the image center.
+
+[[images/vignette_shader.jpg]]
+
+Uniforms:
+* offset: 
+* darkness: 0 - 1 (0 is no change, and 1 is maximum darkness)
+
+```java
+	ShaderPass effect = new ShaderPass( new VignetteShader() );
+	effect.getUniforms().get("offset").setValue(3.5);
 	effect.setRenderToScreen(true);
 ```
