@@ -48,6 +48,8 @@ composer.addPass( effect );
 
 This pass produces an analogue noise overlay similar to a film grain / TV static
 
+[[images/film_pass.jpg]]
+
 ```java
 FilmPass effect = new FilmPass( 
     0.35, // Sets intensity of noise
