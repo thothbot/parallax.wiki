@@ -2,6 +2,8 @@
 
 This is renderer plugin which is used to add additional rendering effects.
 
+## How to use
+
 To use Post-processing you should do the following:
 * Plugin initialization in the `AnimatedScene` instance:
     ```java
@@ -30,3 +32,7 @@ To use Post-processing you should do the following:
     composer.addPass( effectBloom );
     composer.addPass( effectCopy );
     ```
+
+## Available passes
+
+## Shader pass
