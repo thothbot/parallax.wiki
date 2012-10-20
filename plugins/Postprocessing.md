@@ -75,17 +75,35 @@ Used to pass any shaders
 
 ## Built-In post-processing shaders
 
-### BrightnessContrastShader
+### Brightness Contrast
 
-Used for brightness and contrast adjustment
+Used for brightness and contrast adjustment.
 
 [[images/brightness_contrast_shader.jpg]]
 
+Uniforms:
+* brightness: -1 to 1 (-1 is solid black, 0 is no change, and 1 is solid white).
+* contrast: -1 to 1 (-1 is solid gray, 0 is no change, and 1 is maximum contrast)
+
 ```java
-    ShaderPass effect = new ShaderPass( new BrightnessContrastShader() );
-    // Sets brightness: -1 to 1 (-1 is solid black, 0 is no change, and 1 is solid white)
+	ShaderPass effect = new ShaderPass( new BrightnessContrastShader() );
 	effect.getUniforms().get("brightness").setValue(0.3);
-	// Sets contrast: -1 to 1 (-1 is solid gray, 0 is no change, and 1 is maximum contrast)
 	effect.getUniforms().get("contrast").setValue(0.5);
+	effect.setRenderToScreen(true);
+```
+
+### Hue Saturation
+
+Used for Hue and saturation adjustment
+
+[[images/hue_saturation_shader.jpg]]
+
+Uniforms: 
+* hue: -1 to 1 (-1 is 180 degrees in the negative direction, 0 is no change, etc.
+* saturation: -1 to 1 (-1 is solid gray, 0 is no change, and 1 is maximum contrast).
+
+```java
+	ShaderPass effect = new ShaderPass( new HueSaturationShader() );
+	effect.getUniforms().get("hue").setValue(0.9);
 	effect.setRenderToScreen(true);
 ```
