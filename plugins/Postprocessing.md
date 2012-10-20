@@ -75,6 +75,21 @@ Used to pass any shaders
 
 ## Built-In post-processing shaders
 
+### Bleach bypass
+
+Used for effect of the partial or complete skipping of the bleaching function during the processing of a color film. 
+The result is a black and white image over a color image. 
+
+[[bleach_bypass_shader.jpg]]
+
+Uniforms:
+* opacity:
+
+```java
+	ShaderPass effect = new ShaderPass( new BleachBypassShader() );
+	effect.setRenderToScreen(true);
+```
+
 ### Brightness Contrast
 
 Used for brightness and contrast adjustment.
