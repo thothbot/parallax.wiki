@@ -107,3 +107,17 @@ Uniforms:
 	effect.getUniforms().get("hue").setValue(0.9);
 	effect.setRenderToScreen(true);
 ```
+
+### Triangle Blur
+
+This is a basic blur filter, which convolves the image with a pyramid filter. 
+The pyramid filter is separable and is applied as two perpendicular triangle filters.
+ 
+[[images/triangle_blur_shader.jpg]]
+
+
+```java
+	ShaderPass effect = new ShaderPass( new TriangleBlurShader() );
+	effect.getUniforms().get("delta").setValue(new Vector2( 0.1, 0.1 ));
+	effect.setRenderToScreen(true);
+```
