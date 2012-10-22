@@ -75,6 +75,10 @@ Methods:
     * [Q] - rotate the `object` left.
     * [E] - rotate the `object` right.
 
+Methods:
+* `setMovementSpeed()`
+* `setRollSpeed()`
+
 ### Trackball Controls
 
 There are implemented the following:
