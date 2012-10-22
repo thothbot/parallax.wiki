@@ -50,14 +50,18 @@ The result is that objects close to the viewer get more shadow map pixels than o
 	shadowMap.setCascade(true);
 ```
 
-#### Debug shadow camera
+#### Debug shadow map
 
 [[images/shadow_debug.jpg]]
 
-If you wish to see shadow camera, for debug purpose, you can enable it by the following method: 
+If you wish to see the field where scene objects can cast or receive shadow, for debug purpose, 
+you can enable it by the following method:
 
 ```java
 	// By default it is false
 	shadowMap.setDebugEnabled(true);
 ```
 
+With visible shadow camera (see below) the image will the following:
+
+[[images/shadow_debug_camera.jpg]]
