@@ -2,6 +2,8 @@
 
 Controls are used to handle user events, such as mouse move, keyboards events, and make needed operation with a controlled object.
 
+## Description
+
 All controls are inherited from the abstract `Controls` class, which has the following constructor:
 
 ```java
@@ -12,7 +14,7 @@ Where:
 * object - `Object3D` which will be controlled, for example [[Cameras]] objects.
 * widget - Widget where control commands are listened. Basically here should be Canvas3d widget.
 
-## Control from a first person
+All controls has the common initialization. The following controls on an example of control from a first person:
 
 ```java
 class MyScene extends AnimatedScene 
@@ -32,3 +34,10 @@ class MyScene extends AnimatedScene
     }
 }
 ```
+## Detailed topics
+
+### Control from a first person
+
+### Fly controls
+
+### Trackball Controls
