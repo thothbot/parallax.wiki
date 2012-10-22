@@ -47,7 +47,7 @@ There is disabled a context menu for the `widget`.
 Methods:
 
 * `setEnabled()` - Disables/enables the controlls. By default it is `true`.
-* `setRotate()`, `setZoom()`, `setPan()` - Enables/Disables rotation, zoom, pan  respectively.
+* `setRotate()`, `setZoom()`, `setPan()` - Enables/Disables rotation, zoom, pan  respectively. By default they are `true`.
 * `setRotateSpeed()`, `setZoomSpeed()`, `setPanSpeed()` - Sets the rotation, zoom, pan speed respectively. 
 * `setKeyRotate()` , `setKeyZoom()`, `setKeyPan` - Sets keys to handle keyboard events. By default they are `A`, `S`, `D`.
 * `setStaticMoving()` - Enables/disables static moving. By default it is `true`. If it is `false` then enabled dynamic moving and can be configured `setDynamicDampingFactor()`.
