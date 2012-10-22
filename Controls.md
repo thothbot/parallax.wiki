@@ -41,3 +41,14 @@ class MyScene extends AnimatedScene
 ### Fly controls
 
 ### Trackball Controls
+
+There is disabled a context menu for the `widget`.
+
+Methods:
+
+* `setEnabled()` - Disables/enables the controlls. By default it is `true`.
+* `setRotate()`, `setZoom()`, `setPan()` - Enables/Disables rotation, zoom, pan  respectively.
+* `setRotateSpeed()`, `setZoomSpeed()`, `setPanSpeed()` - Sets the rotation, zoom, pan speed respectively. 
+* `setKeyRotate()` , `setKeyZoom()`, `setKeyPan` - Sets keys to handle keyboard events. By default they are `A`, `S`, `D`.
+* `setStaticMoving()` - Enables/disables static moving. By default it is `true`. If it is `false` then enabled dynamic moving and can be configured `setDynamicDampingFactor()`.
+* `setMinDistance()`, `setMaxDistance()` - Sets min and max distances to the object. By default `0` and `Inf`.
