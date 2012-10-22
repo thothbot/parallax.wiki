@@ -1,6 +1,6 @@
 # Shadow map plugin
 
-This is internal plugin which adds shadow to scene.
+This is internal plugin which adds shadow into scene.
 
 This plugin is available in the `core` package.
 
@@ -51,6 +51,8 @@ The result is that objects close to the viewer get more shadow map pixels than o
 ```
 
 #### Debug shadow camera
+
+[[images/shadow_debug.jpg]]
 
 If you wish to see shadow camera, for debug purpose, you can enable it by the following method: 
 
