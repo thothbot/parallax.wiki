@@ -1,5 +1,17 @@
 # Controls
 
+Controls are used to handle user events, such as mouse move, keyboards events, and make needed operation with a controlled object.
+
+All controls are inherited from the abstract `Controls` class, which has the following constructor:
+
+```java
+    public Controls(Object3D object, Widget widget);
+```
+
+Where:
+* object - `Object3D` which will be controlled, for example [[Cameras]] objects.
+* widget - Widget where control commands are listened. Basically here should be Canvas3d widget.
+
 ## Control from a first person
 
 ```java
