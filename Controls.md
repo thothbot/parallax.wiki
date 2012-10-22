@@ -53,6 +53,12 @@ There are implemented the following:
     * [F] - translate the `object` down.
     * [Q] - freez the `object`
 
+
+Methods:
+
+* `setMovementSpeed()`
+* `setLookSpeed()`
+
 ### Fly controls
 
 ### Trackball Controls
