@@ -23,6 +23,7 @@
     * [[Parametric Geometry|ParametricGeometry]]
 * [[Plugins]]
     * [[Post-processing|Postprocessing]]
+    * [[Shadow map|ShadowMap]]
 
 ## Development
 
