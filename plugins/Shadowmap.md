@@ -69,7 +69,7 @@ With visible shadow camera (see below) the image will be the following:
 
 ## How to Make a shadow
 
-To make shadow use should use Directional or Spot [[lights]].
+To make shadow you should use Directional or Spot [[lights]].
 
 Those classes are implementations of the abstract `ShadowLight` class.  
 
