@@ -38,6 +38,21 @@ class MyScene extends AnimatedScene
 
 ### Control from a first person
 
+There are implemented the following:
+* Disabled context menu for the `widget`.
+* Mouse:
+    * Mouse move - rotate the `object`.
+    * Mouse down - translate the `object` forward.
+    * Mouse up - translate the  `object` backward.
+* Keyboard:
+    * [W or *up*] - translate the `object` forward.
+    * [S or *down*] - translate the `object` backward.
+    * [A or *left*] - translate the `object` to the left.
+    * [D or *right*] - translate the `object` to the right.
+    * [R] - translate the `object` up.
+    * [F] - translate the `object` down.
+    * [Q] - freez the `object`
+
 ### Fly controls
 
 ### Trackball Controls
