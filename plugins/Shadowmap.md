@@ -111,7 +111,7 @@ light.setShadowCameraVisible( true );
 
 ### Shadow from Directional light
 
-This light uses Orthographic [[camera]] to generate shadow.  
+This light uses Orthographic [[camera|Cameras]] to generate shadow.  
 
 ```java
 directionalLight.setShadowCameraNear( 200 );
@@ -125,7 +125,7 @@ directionalLight.setShadowCameraBottom( -500 );
 
 ### Shadow from Spot light
 
-This light uses Perspective [[camera]] to generate shadow.
+This light uses Perspective [[camera|Cameras]] to generate shadow.
 
 ```java
 light.setShadowCameraNear( 200 );
