@@ -142,7 +142,7 @@ To cast shadow, just enable it in object properties:
 
 ```java
 mesh.setCastShadow(true);
-``` 
+```
 
 To receive shadow, as well as shadow casting, do the following:
 
