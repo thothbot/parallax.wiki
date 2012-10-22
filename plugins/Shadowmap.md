@@ -20,6 +20,10 @@ You should initialize shadow map plugin in the `AnimatedScene` instance
 
 #### Hard vs Soft shadows
 
+On the image is soft shadow.
+
+[[images/shadow_soft.jpg]]
+
 Using the same lights, you can switch Shadow to Hard Shadows. 
 In this case the transition from lit to shadowed regions is "hard": either something is 
 100% in shadow, or 100% lit. Hard shadows are faster to render but often they look less realistic.
@@ -34,6 +38,8 @@ In this case the transition from lit to shadowed regions is "hard": either somet
 #### Shadow Cascade
 
 Cascaded shadow maps are the best way to combat one of the most prevalent errors with shadowing: perspective aliasing. 
+
+[[images/shadow_hard_nocascade.jpg]]
 
 Cascaded shadows work by dividing viewing area into progressively larger portions and using the same 
 size shadow map on each. 
