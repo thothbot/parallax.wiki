@@ -61,6 +61,20 @@ Methods:
 
 ### Fly controls
 
+* Disabled context menu for the `widget`.
+* Mouse:
+    * Mouse up/down or [*up*/*down*] - pitch the `object` up or down.
+    * Mouse left/right or [*left*/right]  - yaw the `object` left or right.
+* Keyboard:
+    * [W] - translate the `object` forward.
+    * [S] - translate the `object` backward.
+    * [A] - translate the `object` to the left.
+    * [D] - translate the `object` to the right.
+    * [R] - translate the `object` up.
+    * [F] - translate the `object` down.
+    * [Q] - rotate the `object` left.
+    * [E] - rotate the `object` right.
+
 ### Trackball Controls
 
 There are implemented the following:
