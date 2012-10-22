@@ -6,6 +6,7 @@
 ### Detailed topics
 
 - [[RenderingPanel]]
+- [[Controls]]
 - [[Cameras]]
 - [[Lights]]
 - [[Textures]]
