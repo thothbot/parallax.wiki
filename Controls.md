@@ -34,7 +34,7 @@ class MyScene extends AnimatedScene
     }
 }
 ```
-## Detailed topics
+## Available controls
 
 ### Control from a first person
 
