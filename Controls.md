@@ -42,13 +42,34 @@ class MyScene extends AnimatedScene
 
 ### Trackball Controls
 
-There is disabled a context menu for the `widget`.
+There are implemented the following:
+* Disabled context menu for the `widget`.
+* Object rotation: [left mouse button] or [A] + mouse drag
+* Object zooming: [center mouse button] or [S] + mouse drag
+* Object moving or pan: [right mouse button] or [D] + mouse drag
 
 Methods:
 
-* `setEnabled()` - Disables/enables the controlls. By default it is `true`.
-* `setRotate()`, `setZoom()`, `setPan()` - Enables/Disables rotation, zoom, pan  respectively. By default they are `true`.
-* `setRotateSpeed()`, `setZoomSpeed()`, `setPanSpeed()` - Sets the rotation, zoom, pan speed respectively. 
-* `setKeyRotate()` , `setKeyZoom()`, `setKeyPan` - Sets keys to handle keyboard events. By default they are `A`, `S`, `D`.
-* `setStaticMoving()` - Enables/disables static moving. By default it is `true`. If it is `false` then enabled dynamic moving and can be configured `setDynamicDampingFactor()`.
-* `setMinDistance()`, `setMaxDistance()` - Sets min and max distances to the object. By default `0` and `Inf`.
+* `setEnabled()`
+    
+    Disables/enables the controlls. By default it is `true`.
+
+* `setRotate()`, `setZoom()`, `setPan()`
+
+    Enables/Disables rotation, zoom, pan  respectively. By default they are `true`.
+
+* `setRotateSpeed()`, `setZoomSpeed()`, `setPanSpeed()`
+
+    Sets the rotation, zoom, pan speed respectively. 
+
+* `setKeyRotate()` , `setKeyZoom()`, `setKeyPan`
+
+    Sets keys to handle keyboard events. By default they are `A`, `S`, `D`
+.
+* `setStaticMoving()`
+
+   Enables/disables static moving. By default it is `true`. If it is `false` then enabled dynamic moving and can be configured `setDynamicDampingFactor()`.
+
+* `setMinDistance()`, `setMaxDistance()`
+
+   Sets min and max distances to the object. By default `0` and `Inf`.
