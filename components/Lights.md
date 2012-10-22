@@ -60,6 +60,8 @@ Directional light illuminates uniformly along a particular direction. Since it i
 
 This light affects objects using `MeshLambertMaterial` or `MeshPhongMaterial`.
 
+Light is also used to cast [[shadow|shadowmap]].
+
 ```java
 // White directional light at half intensity shining from the top. 
 // Also you can define the lighted distance in the third parameter
@@ -76,17 +78,12 @@ Spot light illuminates from a point in space along a primary direction. Its illu
 
 This light affects objects using `MeshLambertMaterial` or `MeshPhongMaterial`.
 
+Light is also used to cast [[shadow|shadowmap]].
+
 ```java
 // white spotlight shining from the side, casting shadow 
 SpotLight spotLight = new SpotLight( 0xffffff ); 
 spotLight.getPosition().set( 100, 1000, 100 ); 
- 
-spotLight.setCastShadow( true );  
-spotLight.setShadowMapWidth( 1024 ); 
-spotLight.setShadowMapHeight( 1024 );  
-spotLight.setShadowCameraNear( 500 ); 
-spotLight.setShadowCameraFar( 4000 ); 
-spotLight.setShadowCameraFov( 30 );  
 
 getScene().add( spotLight );
 ```
