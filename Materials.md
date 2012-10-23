@@ -6,13 +6,42 @@ Applying materials and rendering the scene again is a snap.
 
 Materials are top-level implementation of shaders. Each material uses specific predefined shader, except `ShaderMaterial`, where can be defined custom [[shaders]].
 
+## Interfaces
+
+Each material implements some predefined interfaces, which determine the behavior of materials.
+
+
+### HasVertexColors
+
+Defines how to apply colors: face, vertex or none.
+
+```java
+material.setVertexColors(Material.COLORS.VERTEX);
+```
+
+### HasWireframe
+
+Defines wireframe structure of the mesh materials.
+
+```java
+material.setWireframe(true);
+material.setWireframeLineWidth(2);
+```
+
 ## Mesh materials
+
+Those materials are used by `Mesh` objects.
 
 The following materials are used by Mesh objects.
 
 ### Basic
 
 A material for drawing geometries in a simple shaded (flat or wireframe) way.
+
+Implements the following interfaces:
+* HasWireframe
+* HasVertexColors
+
 ```java
 MeshBasicMaterial material = new MeshBasicMaterial();
 ```
@@ -27,6 +56,11 @@ material.setWireframe(true);
 
 Lambert is a flat material type that yields a smooth look without highlights. It calculates without taking into account surface reflectivity, which gives a matte, chalk-like appearance. Lambert material is ideal for surfaces that don't have highlights: pottery, chalk, matte paint, and so forth. 
 
+Implements the following interfaces:
+* HasWireframe
+* HasVertexColors
+
+
 ```java
 MeshLambertMaterial material = new MeshLambertMaterial();
 ```
@@ -34,6 +68,10 @@ MeshLambertMaterial material = new MeshLambertMaterial();
 ### Phong
 
 The Phong material type takes into account the surface curvature, amount of light, and camera angle to get accurate shading and highlights. The algorithm results in tight highlights that are excellent for polished shiny surfaces, such as plastic, porcelain, and glazed ceramic.
+
+Implements the following interfaces:
+* HasWireframe
+* HasVertexColors
 
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
@@ -56,3 +94,8 @@ material.setOpacity( 0.2 );
 
 Line line = new Line( geometry, material, Line.TYPE.PIECES );
 ```
+## Shader material
+
+Implements the following interfaces:
+* HasWireframe
+* HasVertexColors
