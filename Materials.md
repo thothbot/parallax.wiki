@@ -10,6 +10,13 @@ Materials are top-level implementation of shaders. Each material uses specific p
 
 Each material implements some predefined interfaces, which determine the behavior of materials.
 
+### HasSpecularMap
+
+This is [[texture|textures]] that shows the ability of reflecting. Specular map does not show the reflection of the scene objects. It shows the reflection of light falling on object. Specular Map contains grayscale pixels. The lighter a pixel, the greater the ability of a material to reflect the light. Accordingly, the darker a pixel, the more material becomes a matte and loses property to reflect light. Materials for ceramic tiles and polished metal can use lighter tones.
+
+```java
+material.setSpecularMap(texture);
+```
 
 ### HasVertexColors
 
