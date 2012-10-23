@@ -10,6 +10,16 @@ Materials are top-level implementation of shaders. Each material uses specific p
 
 Each material implements some predefined interfaces, which determine the behavior of materials.
 
+### HasAmbientEmissiveColor
+
+### HasBumpMap
+
+### HasColor
+
+### HasEnvMap
+
+### HasFog
+
 ### HasLightMap
 
 A lightmap is just a texture for blending. Normally, the lightmap [[textures]] are a grayscale textures. The black area will be the shadowed and in the white are, the obejct will be illuminated.
@@ -25,6 +35,10 @@ For most of the time we can't just use reflection and refraction to create a mat
 ```java
 material.setMap(texture);
 ```
+
+### HasNormalMap
+
+### HasSkinning
 
 ### HasSpecularMap
 
@@ -51,6 +65,8 @@ material.setWireframe(true);
 material.setWireframeLineWidth(2);
 ```
 
+### HasWrap
+
 ## Mesh materials
 
 Those materials are used by `Mesh` objects.
@@ -67,6 +83,10 @@ Implements the following interfaces:
 * HasSpecularMap
 * HasMap
 * HasLightMap
+* HasEnvMap
+* HasFog
+* HasColor
+* HasSkinning
 
 ```java
 MeshBasicMaterial material = new MeshBasicMaterial();
@@ -88,6 +108,12 @@ Implements the following interfaces:
 * HasSpecularMap
 * HasMap
 * HasLightMap
+* HasEnvMap
+* HasFog
+* HasColor
+* HasAmbientEmissiveColor
+* HasSkinning
+* HasWrap
 
 
 ```java
@@ -103,7 +129,15 @@ Implements the following interfaces:
 * HasVertexColors
 * HasSpecularMap
 * HasMap
+* HasNormalMap
 * HasLightMap
+* HasEnvMap
+* HasBumpMap
+* HasFog
+* HasColor
+* HasAmbientEmissiveColor
+* HasSkinning
+* HasWrap
 
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
@@ -114,6 +148,8 @@ MeshPhongMaterial material = new MeshPhongMaterial();
 Implements the following interfaces:
 * HasVertexColors
 * HasMap
+* HasFog
+* HasColor
 
 ```java
 ParticleBasicMaterial material = new ParticleBasicMaterial();
@@ -125,6 +161,8 @@ ParticleSystem particles = new ParticleSystem( geometry, material );
 
 Implements the following interfaces:
 * HasVertexColors
+* HasFog
+* HasColor
 
 ```java
 LineBasicMaterial material = new LineBasicMaterial();
@@ -138,3 +176,6 @@ Line line = new Line( geometry, material, Line.TYPE.PIECES );
 Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
+* HasFog
+* HasColor
+* HasSkinning
