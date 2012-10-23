@@ -75,9 +75,9 @@ public final class ColorifyShader extends Shader
 
 ### How to dynamically update shader source
 
-Some times is needed to updated or generate shader source dynamically.
+Sometimes is needed to update or generate shader source dynamically.
 
-To do this you should insert special mark `[*]` into shader source
+To do this you should insert special mark `[*]` into shader source:
 
 ```c
 uniform vec3 diffuse; 
