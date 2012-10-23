@@ -14,7 +14,7 @@ MeshBasicMaterial material = new MeshBasicMaterial();
 The default will render as flat polygons. To draw the mesh as wireframe, simply set 
 
 ```java
-setWireframe(true)
+material.setWireframe(true);
 ```
 
 ### Lambert
