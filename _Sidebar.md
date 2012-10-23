@@ -10,6 +10,7 @@
 - [[Cameras]]
 - [[Lights]]
 - [[Textures]]
+- [[Shaders]]
 - [[Geometry]]
     - [[Built-in Geometries|Geometries]]
     - [[Parametric Geometry|ParametricGeometry]]
