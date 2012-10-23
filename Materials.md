@@ -79,6 +79,9 @@ MeshPhongMaterial material = new MeshPhongMaterial();
 
 ## Particle material
 
+Implements the following interfaces:
+* HasVertexColors
+
 ```java
 ParticleBasicMaterial material = new ParticleBasicMaterial();
 material.setColor( new Color(0x888888) );
@@ -86,6 +89,9 @@ ParticleSystem particles = new ParticleSystem( geometry, material );
 ```
 
 ## Line material
+
+Implements the following interfaces:
+* HasVertexColors
 
 ```java
 LineBasicMaterial material = new LineBasicMaterial();
