@@ -10,6 +10,14 @@ Materials are top-level implementation of shaders. Each material uses specific p
 
 Each material implements some predefined interfaces, which determine the behavior of materials.
 
+### HasMap
+
+For most of the time we can't just use reflection and refraction to create a material for an object. For example: stone, wood, painting, package, sticky back paper and textile. We must use some [[textures]] to create these materials. 
+
+```java
+material.setMap(texture);
+```
+
 ### HasSpecularMap
 
 Specular map is a [[texture|textures]] that shows the ability of reflecting. Specular map does not show the reflection of the scene objects. It shows the reflection of light falling on object. Specular Map contains grayscale pixels. The lighter a pixel, the greater the ability of a material to reflect the light. Accordingly, the darker a pixel, the more material becomes a matte and loses property to reflect light. Materials for ceramic tiles and polished metal can use lighter tones.
@@ -49,6 +57,7 @@ Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
 * HasSpecularMap
+* HasMap
 
 ```java
 MeshBasicMaterial material = new MeshBasicMaterial();
@@ -68,6 +77,7 @@ Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
 * HasSpecularMap
+* HasMap
 
 
 ```java
@@ -82,6 +92,7 @@ Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
 * HasSpecularMap
+* HasMap
 
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
@@ -91,6 +102,7 @@ MeshPhongMaterial material = new MeshPhongMaterial();
 
 Implements the following interfaces:
 * HasVertexColors
+* HasMap
 
 ```java
 ParticleBasicMaterial material = new ParticleBasicMaterial();
