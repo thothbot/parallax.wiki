@@ -18,6 +18,11 @@ Bump map is one of the most basic ways to create different types of “bumps” 
 
 A bump map simulates relief on objects by perturbing the shading normals according to a [[texture|textures]]. The result is the illusion of bumps, ridges, and imperfections. However, there is no change to the objects’ geometry, so there is no change to an object’s silhouette or the shadow it casts.
 
+```java
+material.setBumpMap(texture);
+material.setBumpScale(1.0);
+```
+
 ### HasColor
 
 ### HasEnvMap
