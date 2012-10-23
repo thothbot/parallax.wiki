@@ -14,6 +14,10 @@ Each material implements some predefined interfaces, which determine the behavio
 
 ### HasBumpMap
 
+Bump map is one of the most basic ways to create different types of “bumps” on a surface  such as indentations and ridges.
+
+A bump map simulates relief on objects by perturbing the shading normals according to a [[texture|textures]]. The result is the illusion of bumps, ridges, and imperfections. However, there is no change to the objects’ geometry, so there is no change to an object’s silhouette or the shadow it casts.
+
 ### HasColor
 
 ### HasEnvMap
