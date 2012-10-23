@@ -1,8 +1,10 @@
 # Materials
 
-Materials are a critical part of creating attractive images and animation in a 3D program. Materials interact with lights, so lighting drives some material choices; for example, if your overall lighting is bright, you might need to make your scene materials somewhat darker. 
+Materials are a critical part of creating attractive images and animation in a 3D program. Materials interact with [[lights]], so lighting drives some material choices; for example, if your overall lighting is bright, you might need to make your scene materials somewhat darker. 
 
-Materials are top-level implementation of shaders. Each material uses specific predefined shader, except `ShaderMaterial`, where can be defined custom shaders.
+Applying materials and rendering the scene again is a snap.
+
+Materials are top-level implementation of shaders. Each material uses specific predefined shader, except `ShaderMaterial`, where can be defined custom [[shaders]].
 
 ## Mesh materials
 
