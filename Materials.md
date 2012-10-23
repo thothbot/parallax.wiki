@@ -10,6 +10,14 @@ Materials are top-level implementation of shaders. Each material uses specific p
 
 Each material implements some predefined interfaces, which determine the behavior of materials.
 
+### HasLightMap
+
+A lightmap is just a texture for blending. Normally, the lightmap [[textures]] are a grayscale textures. The black area will be the shadowed and in the white are, the obejct will be illuminated.
+
+```java
+material.setLightMap(texture);
+```
+
 ### HasMap
 
 For most of the time we can't just use reflection and refraction to create a material for an object. For example: stone, wood, painting, package, sticky back paper and textile. We must use some [[textures]] to create these materials. 
@@ -58,6 +66,7 @@ Implements the following interfaces:
 * HasVertexColors
 * HasSpecularMap
 * HasMap
+* HasLightMap
 
 ```java
 MeshBasicMaterial material = new MeshBasicMaterial();
@@ -78,6 +87,7 @@ Implements the following interfaces:
 * HasVertexColors
 * HasSpecularMap
 * HasMap
+* HasLightMap
 
 
 ```java
@@ -93,6 +103,7 @@ Implements the following interfaces:
 * HasVertexColors
 * HasSpecularMap
 * HasMap
+* HasLightMap
 
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
