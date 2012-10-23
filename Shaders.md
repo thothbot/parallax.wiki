@@ -6,9 +6,9 @@ Vertex shaders describe the traits (position, texture coordinates, colors, etc.)
 
 All shaders have basic abstract class `Shader`.
 
-## How to write new shader
+## How to create a new shader
 
-Lets create a new shader for coloring image to defined color. 
+Lets create a new shader for coloring image to the defined color. 
 
 ### Write new shaders using GLSL
 
@@ -43,7 +43,7 @@ void main() {
 }
 ```
 
-### Create new shader class
+### Create a new shader class
 
 ```java
 public final class ColorifyShader extends Shader
@@ -73,3 +73,30 @@ public final class ColorifyShader extends Shader
 }
 ```
 
+### How to dynamically update shader source
+
+Some times is needed to updated or generate shader source dynamically.
+
+To do this you should insert special mark `[*]` into shader source
+
+```c
+uniform vec3 diffuse; 
+uniform float opacity;				
+[*]
+void main() {
+    gl_FragColor = vec4( diffuse, opacity );		
+[*]		
+}
+```
+
+Then override `updateVertexSource` or `updateFragmentSource` methods in your shader class:
+
+```java
+    @Override
+    protected void updateVertexSource(String src)
+    {
+         String firstIns  = "//The first insert";
+         String secondIns = "//The second insert";
+         super.updateVertexSource(Shader.updateShaderSource(src, firstIns, secondIns));
+    }
+```
