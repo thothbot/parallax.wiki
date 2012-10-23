@@ -1,4 +1,5 @@
 # Materials
+Materials are top-level implementation of shaders. Each material uses specific predefined shader, except `ShaderMaterial`, where can be defined custom shaders.
 
 ## Mesh materials
 
