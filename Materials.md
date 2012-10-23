@@ -12,7 +12,7 @@ Each material implements some predefined interfaces, which determine the behavio
 
 ### HasSpecularMap
 
-This is [[texture|textures]] that shows the ability of reflecting. Specular map does not show the reflection of the scene objects. It shows the reflection of light falling on object. Specular Map contains grayscale pixels. The lighter a pixel, the greater the ability of a material to reflect the light. Accordingly, the darker a pixel, the more material becomes a matte and loses property to reflect light. Materials for ceramic tiles and polished metal can use lighter tones.
+Specular map is a [[texture|textures]] that shows the ability of reflecting. Specular map does not show the reflection of the scene objects. It shows the reflection of light falling on object. Specular Map contains grayscale pixels. The lighter a pixel, the greater the ability of a material to reflect the light. Accordingly, the darker a pixel, the more material becomes a matte and loses property to reflect light. Materials for ceramic tiles and polished metal can use lighter tones.
 
 ```java
 material.setSpecularMap(texture);
@@ -48,6 +48,7 @@ A material for drawing geometries in a simple shaded (flat or wireframe) way.
 Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
+* HasSpecularMap
 
 ```java
 MeshBasicMaterial material = new MeshBasicMaterial();
@@ -66,6 +67,7 @@ Lambert is a flat material type that yields a smooth look without highlights. It
 Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
+* HasSpecularMap
 
 
 ```java
@@ -79,6 +81,7 @@ The Phong material type takes into account the surface curvature, amount of ligh
 Implements the following interfaces:
 * HasWireframe
 * HasVertexColors
+* HasSpecularMap
 
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
