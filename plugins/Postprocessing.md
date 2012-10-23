@@ -87,7 +87,7 @@ composer.addPass( effect );
 
 ### Shader
 
-Used to pass any shaders
+Used to pass any [[shaders]].
 
 ## Built-In post-processing shaders
 
