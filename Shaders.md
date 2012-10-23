@@ -105,7 +105,7 @@ Then override `updateVertexSource` or `updateFragmentSource` methods in your sha
 
 Basically shaders are used as materials for different objects. Or you can use shaders for [[postprocessing]] purpose.
 
-If you want to use shaders as material you should use `ShaderMaterial` class.
+If you want to use shaders as [[material|Materials]] you should use `ShaderMaterial` class.
 
 ```java
 FresnelShader shader = new FresnelShader();
