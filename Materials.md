@@ -32,3 +32,21 @@ The Phong material type takes into account the surface curvature, amount of ligh
 ```java
 MeshPhongMaterial material = new MeshPhongMaterial();
 ```
+
+## Particle material
+
+```java
+ParticleBasicMaterial material = new ParticleBasicMaterial();
+material.setColor( new Color(0x888888) );
+ParticleSystem particles = new ParticleSystem( geometry, material );
+```
+
+## Line material
+
+```java
+LineBasicMaterial material = new LineBasicMaterial();
+material.setColor( new Color( 0xffffff) );
+material.setOpacity( 0.2 );
+
+Line line = new Line( geometry, material, Line.TYPE.PIECES );
+```
