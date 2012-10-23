@@ -100,3 +100,20 @@ Then override `updateVertexSource` or `updateFragmentSource` methods in your sha
          super.updateVertexSource(Shader.updateShaderSource(src, firstIns, secondIns));
     }
 ```
+
+## How to use shaders
+
+Basically shaders are used as a materials for different objects. Or you can use shaders for [[postprocessing]] purpose.
+
+If you want to use shaders as material you should use `ShaderMaterial` class.
+
+```java
+FresnelShader shader = new FresnelShader();
+shader.getUniforms().get("tCube").setValue(textureCube);
+
+ShaderMaterial material = new ShaderMaterial( shader );
+
+Mesh mesh = new Mesh( new SphereGeometry( 100, 32, 16 ), material );
+```
+
+
