@@ -1,3 +1,8 @@
+#### Development version
+
+* The license is changed to BSD
+* Support for GWT v.2.5
+
 #### 17 Oct 2012 - v.1.3
 
 * Added `CompressedTexture`
