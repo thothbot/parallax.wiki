@@ -5,7 +5,8 @@
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
 * Added `Box2`, `Box3`, `Sphere` math classes and implemented in `Geometry`.
-* Added `min()`, `max()`, `clamp()` methods to Vector's classes
+* Added `min()`, `max()`, `clamp()` methods to Vector's classes.
+* Added different `apply()` methods to `Vector3` class.
 
 #### 17 Oct 2012 - v.1.3
 
