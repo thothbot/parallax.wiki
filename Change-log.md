@@ -2,7 +2,7 @@
 
 * The license is changed to the [[Creative Commons Attribution 3.0 Unported License | http://creativecommons.org/licenses/by/3.0/]]
 * Support for [[GWT v.2.5 | http://developers.google.com/web-toolkit/]]
-* Created `shared.math` package and moved math related class into it.
+* Created `shared.math` package and moved math's related classes into it.
 
 #### 17 Oct 2012 - v.1.3
 
