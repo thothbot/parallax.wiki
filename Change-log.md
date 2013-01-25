@@ -4,6 +4,7 @@
 * Support for [[GWT v.2.5 | http://developers.google.com/web-toolkit/]]
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
+* Added `subVectors()` into `Vector3` 
 
 #### 17 Oct 2012 - v.1.3
 
