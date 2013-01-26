@@ -10,6 +10,7 @@
 * Added different `apply()` methods to `Vector3` class.
 * Added `set()`, `clone()`, `determinant()`, `multiply()`, `copy()`, `identity()` methods to `Matrix3` class.
 * Added `equals()`, `lengthSq()`, `conjugate()` methods to `Quaternion` class
+* Refactored `Ray` class
 
 #### 17 Oct 2012 - v.1.3
 
