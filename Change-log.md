@@ -9,7 +9,7 @@
 * Added `min()`, `max()`, `clamp()` methods to Vector's classes.
 * Added different `apply()` methods to `Vector3` class.
 * Added `set()`, `clone()`, `determinant()`, `multiply()`, `copy()`, `identity()` methods to `Matrix3` class.
-* Added `equals()` method to `Quaternion` class
+* Added `equals()`, `lengthSq()` methods to `Quaternion` class
 
 #### 17 Oct 2012 - v.1.3
 
