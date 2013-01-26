@@ -8,6 +8,7 @@
 * Added `Box2`, `Box3`, `Sphere` math classes and implemented in `Geometry`.
 * Added `min()`, `max()`, `clamp()` methods to Vector's classes.
 * Added different `apply()` methods to `Vector3` class.
+* Added `set()` method to `Matrix3` class.
 
 #### 17 Oct 2012 - v.1.3
 
