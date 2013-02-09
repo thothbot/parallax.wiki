@@ -13,6 +13,7 @@
 * Added `set()`, `clone()`, `determinant()`, `multiply()`, `copy()`, `identity()` methods to `Matrix3` class.
 * Added `equals()`, `lengthSq()`, `conjugate()` methods to `Quaternion` class.
 * Added `AsteriskGeometry` class
+* Added `DashedShader` class
 * Refactored `Ray` class
 * Replaced `UV` with `Vector2`
 
