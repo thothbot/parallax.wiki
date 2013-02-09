@@ -5,6 +5,7 @@
 * Added tests
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
+* Added `Raycaster` class
 * Added `Triangle` class in `shared.math`.
 * Added `Box2`, `Box3`, `Sphere` math classes and implemented in `Geometry`.
 * Added `min()`, `max()`, `clamp()` methods to Vector's classes.
