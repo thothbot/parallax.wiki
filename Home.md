@@ -6,6 +6,7 @@
 
 ## Getting Started
 
+* [[Download]]
 * [[Installing Parallax| Installing]]
 * [[Creating a new application| NewApplication]]
 * [[Parallax packages| Packages]]

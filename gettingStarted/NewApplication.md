@@ -8,7 +8,7 @@ Let's do few easy steps to create a first 3D Scene.
 
 **Package:** `com.example.myproject`
 
-Download the latest [Parallax library](http://github.com/thothbot/parallax/downloads) and [[Install| Installing]] it into your new project.
+Download the latest [[Parallax library| Download]] and [[Install| Installing]] it into your new project.
 
 In the package `com.example.myproject` create GWT configuration file: `Myproject.gwt.xml`
 with the following content:

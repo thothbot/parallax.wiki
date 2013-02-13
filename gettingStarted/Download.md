@@ -1,0 +1,10 @@
+# Download
+
+## Download JAR
+
+For the following versions are required [[GWT SDK 2.4| http://developers.google.com/web-toolkit/download]]. 
+
+* [[parallax-1.3.jar|http://thothbot.github.com/parallax/download/parallax-1.3.jar]]
+* [[parallax-1.2.jar|http://thothbot.github.com/parallax/download/parallax-1.2.jar]]
+* [[parallax-1.1.jar|http://thothbot.github.com/parallax/download/parallax-1.1.jar]]
+* [[parallax-1.0.jar|http://thothbot.github.com/parallax/download/parallax-1.0.jar]]

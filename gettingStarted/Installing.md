@@ -10,7 +10,7 @@ install [[GWT Plugin for Eclipse| http://developers.google.com/web-toolkit/downl
 
 ## Download and install Parallax library
 
-Download the latest version of [[Parallax library| http://github.com/thothbot/parallax/downloads]].
+Download the latest version of [[Parallax library| Download]].
 
 In Eclipse IDE Create new GWT Application as described [[here|NewApplication]].
 
