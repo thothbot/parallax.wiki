@@ -2,7 +2,6 @@
 
 * The license is changed to the [[Creative Commons Attribution 3.0 Unported License | http://creativecommons.org/licenses/by/3.0/]]
 * Support for [[GWT v.2.5 | http://developers.google.com/web-toolkit/]]
-* Support for [[Apache Maven| http://maven.apache.org/]]
 * Added tests
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
