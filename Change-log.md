@@ -16,7 +16,7 @@
 * Added `AsteriskGeometry` class
 * Added `DashedShader` class
 * Added `smoothstep` and `smootherstep` to `Mathematics`
-* Refactored `Ray` class
+* Refactored `Ray`, `Color` classes
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
 
