@@ -21,6 +21,7 @@
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
 * Removed `ColorUtils`
+* Removed `getPosition()` and `getColumn*()` from `Matrix4`
 
 #### 17 Oct 2012 - v.1.3
 
