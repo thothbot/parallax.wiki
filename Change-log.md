@@ -15,6 +15,7 @@
 * Added `equals()`, `lengthSq()`, `conjugate()` methods to `Quaternion` class.
 * Added `AsteriskGeometry` class
 * Added `DashedShader` class
+* Added `smoothstep` and `smootherstep` to `Mathematics`
 * Refactored `Ray` class
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
