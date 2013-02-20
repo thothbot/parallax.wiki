@@ -19,6 +19,7 @@
 * Refactored `Ray`, `Color` classes
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
+* Removed `ColorUtils`
 
 #### 17 Oct 2012 - v.1.3
 
