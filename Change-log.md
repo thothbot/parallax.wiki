@@ -8,15 +8,18 @@
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
 * Added `Raycaster` class
+* Added `Line3` class
 * Added `Triangle` class in `shared.math`.
 * Added `Box2`, `Box3`, `Sphere` math classes and implemented in `Geometry`.
 * Added `min()`, `max()`, `clamp()` methods to Vector's classes.
-* Added different `apply()` methods to `Vector3` class.
+* Added `getNormalMatrix()` to `Matrix3` class
+* Added different `apply()`, `applyEuler`, `applyAxisAngle`, `projectOnVector`, `projectOnPlane`, `reflect` methods to `Vector3` class.
 * Added `set()`, `clone()`, `determinant()`, `multiply()`, `copy()`, `identity()` methods to `Matrix3` class.
 * Added `equals()`, `lengthSq()`, `conjugate()` methods to `Quaternion` class.
 * Added `AsteriskGeometry` class
 * Added `DashedShader` class
-* Refactored `Ray` class
+* Added `smoothstep` and `smootherstep` to `Mathematics`
+* Refactored `Ray`, `Color` classes
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
 * And much more...
