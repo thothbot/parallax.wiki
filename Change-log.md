@@ -1,7 +1,9 @@
 #### Development version
 
+#### 21 Jan 2015 - v.1.4
+
 * The license is changed to the [[Creative Commons Attribution 3.0 Unported License | http://creativecommons.org/licenses/by/3.0/]]
-* Support for [[GWT v.2.5 | http://developers.google.com/web-toolkit/]]
+* Support for [[GWT v.2.6 | http://developers.google.com/web-toolkit/]]
 * Added tests
 * Created `shared.math` package and moved math's related classes into it.
 * Added `Plane` class and implemented in `Frustum`.
@@ -17,6 +19,7 @@
 * Refactored `Ray` class
 * Replaced `UV` with `Vector2`
 * Removed `materials` and `sides` from `CubeGeometry`
+* And much more...
 
 #### 17 Oct 2012 - v.1.3
 
