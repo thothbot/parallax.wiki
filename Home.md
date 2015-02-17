@@ -27,7 +27,3 @@
 * [[Plugins]]
     * [[Post-processing|Postprocessing]]
     * [[Shadow map|ShadowMap]]
-
-## Development
-
-* [Change log](http://github.com/thothbot/parallax/wiki/Change-log)
