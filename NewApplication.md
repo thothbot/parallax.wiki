@@ -46,7 +46,7 @@ public class Myproject implements EntryPoint {
 }
 ```
 
-Ok, then in the folder `war` put the file `index.html` with the following content:
+Ok, then in the folder `war` put the file `Myproject.html` with the following content:
 
 ```html
 <!doctype html>
@@ -186,4 +186,4 @@ That's it! Lets start the project and see what we have. You should see something
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
 
-* [[Source code|https://github.com/thothbot/parallax-newapplication]]
+[[Source code|https://github.com/thothbot/parallax-newapplication]]
