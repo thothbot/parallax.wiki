@@ -54,7 +54,7 @@ Ok, then in the folder `war` put the file `index.html` with the following conten
   <head>
     <meta http-equiv="content-type" content="text/html; charset=UTF-8">
     <title>My project</title>
-    <script type="text/javascript" language="javascript" src="example/example.nocache.js"></script>
+    <script type="text/javascript" language="javascript" src="myproject/myproject.nocache.js"></script>
   </head>
 
   <body />
@@ -72,13 +72,13 @@ http://java.sun.com/xml/ns/javaee/web-app_2_5.xsd" version="2.5">
 
   <!-- Default page to serve -->
   <welcome-file-list>
-    <welcome-file>index.html</welcome-file>
+    <welcome-file>Myproject.html</welcome-file>
   </welcome-file-list>
   
 </web-app>
 ```
 
-Then for testing run the application and open the URL `http://127.0.0.1:8888/index.html?gwt.codesvr=127.0.0.1:9997`. 
+Then for testing run the application and open the URL `http://127.0.0.1:8888/Myproject.html?gwt.codesvr=127.0.0.1:9997`. 
 
 You should see **Its worked** in the browser window.
 
@@ -139,7 +139,7 @@ class MyScene extends AnimatedScene {
 
       camera.getPosition().setZ(400);
 
-      CubeGeometry geometry = new CubeGeometry( 200, 200, 200 );
+      BoxGeometry geometry = new BoxGeometry( 200, 200, 200 );
 
       MeshBasicMaterial material = new MeshBasicMaterial();
       material.setColor( new Color(0xFF0000) );
@@ -185,3 +185,5 @@ That's it! Lets start the project and see what we have. You should see something
 [[images/wireframe_cube.gif]]
 
 **Please note: rendering in GWT development mode will be a little bit slow. You should compile the project to have good frame rate.**!
+
+* [[Source code|https://github.com/thothbot/parallax-newapplication]]
