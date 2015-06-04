@@ -55,3 +55,11 @@ To use plugins in your project you should import necessary plugin's package in t
 <inherits name="thothbot.parallax.plugins.sprite.Sprite"/>
 
 ```
+
+Or you can use one of the [effects](https://github.com/thothbot/parallax/tree/master/src/thothbot/parallax/plugins/effects)
+
+```xml
+
+<inherits name="thothbot.parallax.plugins.effects.Effects"/>
+
+```
