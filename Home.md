@@ -1,4 +1,10 @@
-# Parallax documentation
+# Parallax 2.0
+
+> Under development
+
+* [[Parallax and Threejs compatibility]]
+
+# Parallax 1.x
 
 > Parallax is a high-productivity Google Web Toolkit 3D library that integrates the components and APIs you need for modern 3D web application content. 
 >
