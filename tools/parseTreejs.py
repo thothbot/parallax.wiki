@@ -26,5 +26,5 @@ for root, directories, filenames  in os.walk(THREEJS_SORCE_DIR):
 f = open(OUT_FILE,'w')
 od = collections.OrderedDict(sorted(retval.items()))
 for cls, file in od.items():
-    f.write('<tr><td>\n\n`THREE.' + cls + '`\n\n</td><td>***</td></tr>\n')
+    f.write('`THREE.' + cls + '` | ***\n')
 f.close()
