@@ -1,8 +1,4 @@
-## Classes
-
-
 ## Folder `src`:
-
 
 ###### `animation`
 
