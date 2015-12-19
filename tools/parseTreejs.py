@@ -43,8 +43,8 @@ for root, directories, filenames  in os.walk(THREEJS_SORCE_DIR):
             if re.match('THREE\.([^\.]+)\.prototype\s*\=', line, re.IGNORECASE):
                 match = re.search('THREE\.([^\.]+)\.prototype\s*\=', line, re.IGNORECASE)
                 threeCls = match.group(1).strip()
-            elif re.match('THREE\.([^\.]+)\s*\=\s?function', line, re.IGNORECASE):
-                match = re.search('THREE\.([^\.]+)\s*\=\s?function', line, re.IGNORECASE)
+            elif re.match('THREE\.([^\.]+)\s*\=\s?(?:function|{)', line, re.IGNORECASE):
+                match = re.search('THREE\.([^\.]+)\s*\=\s(?:function|{)', line, re.IGNORECASE)
                 threeCls = match.group(1).strip()
 
             dir = root.replace(THREEJS_SORCE_DIR + '\\', "")
@@ -73,8 +73,8 @@ for root, directories, filenames  in os.walk(PARALLAX_SORCE_DIR):
             match = re.search('\@ThreeJsObject\(\"([^"]+)\"\)', str, re.IGNORECASE)
             if match:
                 threeCls = match.group(1).strip()
-
-                match = re.search('public\s(?:final)?\s*class ([^ {]+)', str, re.IGNORECASE)
+                print(filename)
+                match = re.search('public\s(?:final|abstract)?\s*class ([^ {]+)', str, re.IGNORECASE)
                 cls = match.group(1).strip()
 
                 match = re.search('package ([^;]+);', str, re.IGNORECASE)
