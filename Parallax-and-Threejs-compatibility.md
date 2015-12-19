@@ -1,3 +1,4 @@
+
 ## Folder `src`:
 
 ###### `animation`
@@ -197,23 +198,23 @@
 
 | Three.js 0.73 | Parallax 2.0 |
 | --- | --- |
-| `THREE.Box2`<br><sub><sup>src\math\Box2.js</sup></sub> | *** |
-| `THREE.Box3`<br><sub><sup>src\math\Box3.js</sup></sub> | *** |
-| `THREE.Color`<br><sub><sup>src\math\Color.js</sup></sub> | *** |
-| `THREE.Euler`<br><sub><sup>src\math\Euler.js</sup></sub> | *** |
-| `THREE.Frustum`<br><sub><sup>src\math\Frustum.js</sup></sub> | *** |
-| `THREE.Line3`<br><sub><sup>src\math\Line3.js</sup></sub> | *** |
-| `THREE.Matrix3`<br><sub><sup>src\math\Matrix3.js</sup></sub> | *** |
-| `THREE.Matrix4`<br><sub><sup>src\math\Matrix4.js</sup></sub> | *** |
-| `THREE.Plane`<br><sub><sup>src\math\Plane.js</sup></sub> | *** |
-| `THREE.Quaternion`<br><sub><sup>src\math\Quaternion.js</sup></sub> | *** |
-| `THREE.Ray`<br><sub><sup>src\math\Ray.js</sup></sub> | *** |
-| `THREE.Sphere`<br><sub><sup>src\math\Sphere.js</sup></sub> | *** |
-| `THREE.Spline`<br><sub><sup>src\math\Spline.js</sup></sub> | *** |
-| `THREE.Triangle`<br><sub><sup>src\math\Triangle.js</sup></sub> | *** |
-| `THREE.Vector2`<br><sub><sup>src\math\Vector2.js</sup></sub> | *** |
-| `THREE.Vector3`<br><sub><sup>src\math\Vector3.js</sup></sub> | *** |
-| `THREE.Vector4`<br><sub><sup>src\math\Vector4.js</sup></sub> | *** |
+| `THREE.Box2`<br><sub><sup>src\math\Box2.js</sup></sub> |  `Box2` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Box3`<br><sub><sup>src\math\Box3.js</sup></sub> |  `Box3` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Color`<br><sub><sup>src\math\Color.js</sup></sub> |  `Color` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Euler`<br><sub><sup>src\math\Euler.js</sup></sub> |  `Euler` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Frustum`<br><sub><sup>src\math\Frustum.js</sup></sub> |  `Frustum` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Line3`<br><sub><sup>src\math\Line3.js</sup></sub> |  `Line3` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Matrix3`<br><sub><sup>src\math\Matrix3.js</sup></sub> |  `Matrix3` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Matrix4`<br><sub><sup>src\math\Matrix4.js</sup></sub> |  `Matrix4` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Plane`<br><sub><sup>src\math\Plane.js</sup></sub> |  `Plane` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Quaternion`<br><sub><sup>src\math\Quaternion.js</sup></sub> |  `Quaternion` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Ray`<br><sub><sup>src\math\Ray.js</sup></sub> |  `Ray` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Sphere`<br><sub><sup>src\math\Sphere.js</sup></sub> |  `Sphere` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Spline`<br><sub><sup>src\math\Spline.js</sup></sub> |  `Spline` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Triangle`<br><sub><sup>src\math\Triangle.js</sup></sub> |  `Triangle` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Vector2`<br><sub><sup>src\math\Vector2.js</sup></sub> |  `Vector2` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Vector3`<br><sub><sup>src\math\Vector3.js</sup></sub> |  `Vector3` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
+| `THREE.Vector4`<br><sub><sup>src\math\Vector4.js</sup></sub> |  `Vector4` <br><sub><sup>org.parallax3d.parallax.math</sup></sub> |
 
 ###### `objects`
 
