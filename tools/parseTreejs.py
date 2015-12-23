@@ -12,7 +12,7 @@ import re
 import collections
 
 includes_threejs = ['*.js']
-excludes_threejs = ['*\Three.js']
+excludes_threejs = ['*\Three.js', '*\GeometryUtils.js', '*\ShaderLib.js', '*\ShaderChunk.js', '*\\UniformsLib.js']
 
 includes_parallax = ['*.java']
 excludes_parallax = []
@@ -26,7 +26,7 @@ excludes_parallax = r'|'.join([fnmatch.translate(x) for x in excludes_parallax])
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 THREEJS_SORCE_DIR = os.path.join(SCRIPT_DIR, os.pardir, os.pardir, os.pardir, 'libs', 'three.js', 'src')
-PARALLAX_SORCE_DIR = os.path.join(SCRIPT_DIR, os.pardir, os.pardir, os.pardir, 'repos', 'parallax', 'core', 'src')
+PARALLAX_SORCE_DIR = os.path.join(SCRIPT_DIR, os.pardir, os.pardir, os.pardir, 'repos', 'parallax', 'parallax', 'src')
 OUT_FILE = os.path.join(SCRIPT_DIR, 'three_classes.txt')
 
 data_threejs = {}
@@ -109,7 +109,7 @@ for k, v in od.items():
 
     java_data = "***"
     if key in data_parallax:
-        java_data = ' `' + data_parallax[key]['cls'] + '` <br><sub><sup>' + data_parallax[key]['package'] + '</sup></sub>'
+        java_data = '<sub><sup>' + data_parallax[key]['package'] + '.</sup></sub>`' + data_parallax[key]['cls'] + '`'
 
     f.write('| `' + key + '`' + '<br><sub><sup>' + v["dir_file"] + '</sup></sub>' + ' | ' + java_data + ' |\n')
 
