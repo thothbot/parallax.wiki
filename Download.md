@@ -1,6 +1,6 @@
 # Download
 
-## Download JAR
+## Download Parallax 1.x JAR
 
 For the following versions are required [[GWT SDK 2.6| http://developers.google.com/web-toolkit/download]] or [[GWT SDK 2.7| http://developers.google.com/web-toolkit/download]] . 
 
