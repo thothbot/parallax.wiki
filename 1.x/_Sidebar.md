@@ -1,7 +1,7 @@
 ### Getting started
 
-- [[Creating a new application | NewApplication]]
-- [[Parallax packages| Packages]]
+- [[Creating a new application | 1.x-NewApplication]]
+- [[Parallax packages| 1.x Packages]]
 
 ### Detailed topics
 
