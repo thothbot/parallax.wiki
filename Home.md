@@ -1,3 +1,5 @@
+[[images/logo.png]]
+
 # Parallax 2.0
 
 > Under development
